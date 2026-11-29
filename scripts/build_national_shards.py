@@ -13,6 +13,7 @@ import concurrent.futures
 import gzip
 import hashlib
 import json
+import re
 import sys
 import urllib.request
 import zipfile
@@ -24,7 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_sharded_data import load_poles_from_js_or_json
 from fetch_pref_gtfs import infer_operator_meta
 from gtfs_to_app_data import convert_gtfs
-from toei_trip_calls import attach_community_calls
+from toei_trip_calls import attach_trip_calls
 
 API_URL = "https://api.gtfs-data.jp/v2/files"
 TOEI_URL = "https://api-public.odpt.org/api/v4/files/Toei/data/ToeiBus-GTFS.zip"
@@ -162,7 +163,7 @@ def process_feed(task: Tuple[int, int, Dict, Path]) -> Tuple[int, str, List[Dict
         )
         prefix = f"nat_p{pref:02d}_{idx:03d}_"
         poles = converted.get("poles", [])
-        attach_community_calls(poles, zip_path, prefix)
+        attach_trip_calls(poles, zip_path, prefix, public=True)
         op_full = operator_label(org_name, feed_name)
         _, lic_label, lic_url = is_allowed_public_catalog_license(item)
         for p in poles:
@@ -249,6 +250,8 @@ def write_pref_shards(pref_code: int, poles: List[Dict], out_data_dir: Path) -> 
         route_ids = sorted({str(r["gtfs_route_id"]) for r in routes if r.get("gtfs_route_id")})
         if route_ids:
             index_entry["rids"] = route_ids
+        if any(re.search(r"高速バス|高速線|高速乗合|ハイウェイ|Highway Bus", name, re.I) for name in route_names):
+            index_entry["highway"] = True
         if len(route_names) >= 2:
             index_entry["rns"] = route_names
         if len(routes) >= 2:

@@ -48,7 +48,7 @@ from extra_feeds_registry import (
     sendai_urls_on,
 )
 from gtfs_to_app_data import convert_gtfs
-from toei_trip_calls import attach_community_calls
+from toei_trip_calls import attach_trip_calls
 
 JST = timezone(timedelta(hours=9))
 
@@ -574,6 +574,8 @@ def write_pref_shards_z(pref_code: int, poles: List[Dict], out_dir: Path) -> Opt
         route_ids = sorted({str(r["gtfs_route_id"]) for r in routes if r.get("gtfs_route_id")})
         if route_ids:
             entry["rids"] = route_ids
+        if any(re.search(r"高速バス|高速線|高速乗合|ハイウェイ|Highway Bus", name, re.I) for name in route_names):
+            entry["highway"] = True
         if len(route_names) >= 2:
             entry["rns"] = route_names
         if len(routes) >= 2:
@@ -746,7 +748,7 @@ def run_public_sync(
                     include_fares=fid != "nagoya_city",  # 市営のゾーンから乗降時の支払い方法は判定できない。
                 )
                 new_poles = conv.get("poles", [])
-                attach_community_calls(new_poles, zip_path, effective_prefix)
+                attach_trip_calls(new_poles, zip_path, effective_prefix, public=True)
                 if new_poles:
                     route_lines = extract_routes_from_gtfs(
                         zip_path=zip_path,
@@ -973,7 +975,7 @@ def run_bundled_odpt_build(
                     allowed_route_types=feed.get("allowed_route_types"),
                 )
                 new_poles = conv.get("poles", [])
-                attach_community_calls(new_poles, zip_path, prefix)
+                attach_trip_calls(new_poles, zip_path, prefix)
                 if new_poles:
                     route_lines = extract_routes_from_gtfs(
                         zip_path=zip_path,

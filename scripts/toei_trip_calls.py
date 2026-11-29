@@ -1,5 +1,8 @@
 """Keep the service and ordered onward calls from the same GTFS as the timetable."""
+import base64
 import hashlib
+import json
+import zlib
 from collections import defaultdict
 from itertools import groupby
 from zipfile import ZipFile
@@ -28,12 +31,14 @@ def find_turnback(calls, fallback, names):
     return None
 
 
-def build_trip_calls(zip_path, *, community_prefix=None):
+def build_trip_calls(zip_path, *, community_prefix=None, route_ids=None):
     version = hashlib.sha256(zip_path.read_bytes()).hexdigest()
     with ZipFile(zip_path) as archive:
         trips = {r["trip_id"]: r for r in read_csv_from_zip(archive, "trips.txt")}
         names = {r["stop_id"]: r["stop_name"] for r in read_csv_from_zip(archive, "stops.txt")}
         rows = read_csv_from_zip(archive, "stop_times.txt")
+    if route_ids is not None:
+        trips = {tid: row for tid, row in trips.items() if row["route_id"] in route_ids}
     if community_prefix is not None:
         # An incomplete source trip cannot establish its own terminal or sequence.
         invalid = {r["trip_id"] for r in rows if r.get("stop_id") not in names
@@ -86,10 +91,21 @@ def build_trip_calls(zip_path, *, community_prefix=None):
     return poles
 
 
-def attach_community_calls(poles, zip_path, prefix):
-    if not poles or poles[0].get("operator_type") != "community":
+def compact_calls(onward):
+    # New public feeds retain a small timetable payload for older app versions.
+    raw = json.dumps(onward, ensure_ascii=False, separators=(",", ":")).encode()
+    return base64.b64encode(zlib.compress(raw)).decode("ascii")
+
+
+def attach_trip_calls(poles, zip_path, prefix, *, public=False):
+    if not poles:
         return
-    onward = build_trip_calls(zip_path, community_prefix=prefix)
+    route_ids = {r["gtfs_route_id"] for p in poles for r in p["routes"]}
+    onward = build_trip_calls(zip_path, community_prefix=prefix, route_ids=route_ids)
     for pole in poles:
         if pole["pole_id"] in onward:
-            pole["onward"] = onward[pole["pole_id"]]
+            calls = onward.pop(pole["pole_id"])
+            if public and pole.get("operator_type") != "community":
+                pole["onward_z"] = compact_calls(calls)
+            else:
+                pole["onward"] = calls

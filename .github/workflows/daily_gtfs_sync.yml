@@ -94,6 +94,21 @@ jobs:
             git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
           fi
 
+      - name: Refresh monthly Wikipedia popularity rankings
+        id: rankings
+        continue-on-error: true
+        run: |
+          month=$(date -u +%Y-%m)
+          previous=$(jq -r '.updated // ""' data/spots/rankings.json 2>/dev/null || true)
+          if [[ "$previous" == "$month"-* ]]; then exit 0; fi
+          python3 scripts/update_spot_rankings.py
+          git add -- data/spots/rankings.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh monthly sightseeing rankings for $month"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
+
       - name: Publish updated data to GitHub Pages
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -122,3 +137,6 @@ jobs:
           done
           echo "::error::GitHub Pages did not publish $sha within four minutes."
           exit 1
+      - name: Report ranking refresh failure
+        if: steps.rankings.outcome == 'failure'
+        run: exit 1
