@@ -1411,8 +1411,8 @@
           "name": "東京都交通局（都営バス）",
           "pole_count": 3593,
           "rt": true,
-          "valid_from": "20261128",
-          "valid_to": "20291127",
+          "valid_from": "20261129",
+          "valid_to": "20291128",
           "license": "CC BY 4.0"
         },
         {
@@ -3374,7 +3374,7 @@
           "pole_count": 921,
           "rt": false,
           "valid_from": "20261007",
-          "valid_to": "20270228",
+          "valid_to": "20270301",
           "license": "CC BY 4.0"
         },
         {
@@ -3383,7 +3383,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270228",
+          "valid_to": "20270301",
           "license": "CC BY 4.0"
         },
         {
@@ -3392,7 +3392,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270228",
+          "valid_to": "20270301",
           "license": "CC BY 4.0"
         },
         {
@@ -3401,7 +3401,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270228",
+          "valid_to": "20270301",
           "license": "CC BY 4.0"
         },
         {
@@ -3419,7 +3419,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261017",
-          "valid_to": "20270228",
+          "valid_to": "20270301",
           "license": "CC BY 4.0"
         },
         {
@@ -3437,7 +3437,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270228",
+          "valid_to": "20270301",
           "license": "CC BY 4.0"
         },
         {
@@ -3446,7 +3446,7 @@
           "pole_count": 365,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270228",
+          "valid_to": "20270301",
           "license": "CC BY 4.0"
         },
         {
@@ -3473,7 +3473,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270228",
+          "valid_to": "20270301",
           "license": "CC BY 4.0"
         },
         {
@@ -4722,7 +4722,7 @@
           "pole_count": 1318,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "area": "福山・尾道・府中",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・中国バス（CC0）",
@@ -4770,7 +4770,7 @@
           "pole_count": 665,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "area": "福山・笠岡・井原",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・井笠バスカンパニー（CC0）",
@@ -4794,7 +4794,7 @@
           "pole_count": 544,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "area": "広島県福山市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・鞆鉄道（CC0）",
@@ -6057,7 +6057,7 @@
           "pole_count": 4621,
           "rt": true,
           "valid_from": "20261104",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
         {
@@ -6074,7 +6074,7 @@
           "name": "熊本電鉄（熊本電鉄バス）",
           "pole_count": 561,
           "rt": true,
-          "valid_from": "20261123",
+          "valid_from": "20261129",
           "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
@@ -6355,7 +6355,7 @@
       ]
     }
   ],
-  "generated_at": "2026-11-28T18:13:15+09:00",
+  "generated_at": "2026-11-29T10:16:10+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }

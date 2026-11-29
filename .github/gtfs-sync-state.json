@@ -1,8 +1,8 @@
 {
-  "catalog_sha256": "02ecb6952e2bca376f3f25d6401abfb6b20c99acc00d20866d6e51d601411772",
-  "toei_sha256": "4de4c910b40a28e089cdb14eec1924c6e1ec1d13ad3da33394e66c589d08fa60",
+  "catalog_sha256": "6d1012aaee0a3b3ebd60d500fe515d918ef62602d846aebac421ff1c80f43a69",
+  "toei_sha256": "cd037209d4914a4be92de454a070d9070b0982ba4bb5421941db8e1cf1ebf661",
   "patches_sha256": "62f8c3c32c405a805e26f989108eeb7a1641b14bcf2199b80dfb1e76ac9eef3c",
-  "extra_feeds_sha256": "b38a5d919c1c3b1ed89c22e42da7d999b9b08310ec91f3621068f4e4568d3551",
+  "extra_feeds_sha256": "5d3abd64c6953a02767dfd787cf1b04a7b79617adbbdddbc7bc606b0c735315a",
   "feed_versions": {
     "gan-wu/shiokazeline": "3b922768ddde04303b3b6eb8f0dead77e3878fd257ed3eff8ead3825396c2814",
     "ishikariwanshinko/on-demandtransit_itsumo": "6346709b2876db789958cb116699af7e5d674ea7bf934d4bd02d44120b496a44",
@@ -260,14 +260,14 @@
     "kumanocity/shuyubus": "5a01e0a97a448d18671de71fb581c341523f96f750a41556258bad9acdbf8666",
     "kuwanacity/communitybus": "dc561732e3857c36618df6e4815cac54aedde43325803e17db4302d4b147daa6",
     "matsusakacity/communitybus": "4183bd879aa6bc6a1aacd3213f20b995015d5f93f709f6bd56f75e8711e2aa1c",
-    "mie-kotsu/sancochusei": "d50666b8a31cc5876e7a4b9512b3ff3d1218eafcef858586b3c49ea4fc69c9fd",
-    "mie-kotsu/sancoiga": "d90ea084244a2ef0a850a81e5d39790fc3b9f227cbb2b0689e03a9952185d3ad",
-    "mie-kotsu/sancoinanki": "67983f14bca9dfe46d74e554d316a0b82b0f49d3aedc07c0c453adc05b233c2e",
-    "mie-kotsu/sancoise": "1f4196c686df547082f9f8df36a027a8859eb90e647241dbf357de63fea29308",
-    "mie-kotsu/sancokuwana": "201c22c7f0e64942cf984ef41ae320910c7f160c45379c3b3ad024205672198e",
-    "mie-kotsu/sancomatsusaka": "e0b6b3dfafef4ab2ad94fdb2645022e40d39687bebbea4301280f85a0ad1a698",
-    "mie-kotsu/sancoshima": "4693176284046ae7691af32fc590dd02bb19f440b7b16fb666d0afdf31aa994a",
-    "mie-kotsu/sancoyokkaichi": "acbe414c96d7470cc88784de7c518813167ddc144ce59cfcea7d1c06ea81c023",
+    "mie-kotsu/sancochusei": "5d443e20976ccb64f77f879a1f44a74edf871364b3b84aa3a1cafb80bac8574a",
+    "mie-kotsu/sancoiga": "adbd58f1d273366e5da1902459dfeba90924d910ca94bbb9c1140c510311ec7a",
+    "mie-kotsu/sancoinanki": "b57d96d6861309793a608e25fa4cee0a1a27a04605fe5f69811f89788a6bcbfc",
+    "mie-kotsu/sancoise": "73715bbe4f2a28b0d30545913ab0be4bd931f9637916012630ac2eb8620e6c8a",
+    "mie-kotsu/sancokuwana": "8017a94df97cd772c8a6b227dc1fdb96847d7c63cb9a0c9175a2af3114a89879",
+    "mie-kotsu/sancomatsusaka": "1b097d0485dfb0226330105fa7d5e805b31f2dbdcf2848afdc8a606ad45c9008",
+    "mie-kotsu/sancoshima": "385eb1c82cc0ecc45ca94a380be7eee8697a0af8fd253dac290dba742d8c4a5c",
+    "mie-kotsu/sancoyokkaichi": "db9bfc2ca843f6a16fc01228b9dd47421cfb05d769177210b05d2f41f6c72d69",
     "mie-meiwatown/chominbus": "da4481f34321fe8c3b4d5b940afb1c0fa457bb0e46b5e71bc8311c96c94e169a",
     "minamiisetown/choeibus": "c9dd25a3a3b9217d4fa2cc65e4f5144902d999e29834107a356904528fec950e",
     "nabaricity/communitybus": "7407466759bc54c9d5c5f33372ab4c6898f225b5ad33a9abc64e11ddc17ce070",
@@ -477,12 +477,12 @@
     "hiradocity/fureaibus": "79639c36e80ec9ef5756c843458e6b396c3e7dc03dbd3cd66f20a5a06ba8086e",
     "keneibus/nagasaki-kenei-bus": "6ab5d75ec097d840c942cdd5c2770998dc3b37749df2563617a44ca1527313a5",
     "kamizonokotsu/SuperBanpeiyu": "4b6321f3ef396780c784757566cd2a4ff417ffe45d0b2bb9519ca1ed38155800",
-    "kuma-bus/kuma-bus": "ce99943f1886f9fef615d97f7f73bcd8eccaf1fddcbe7ed6a9050d0883205989",
+    "kuma-bus/kuma-bus": "64b15088b302f0a24436e9c7a185def0d097505477b3c9ecb58c041c375f9200",
     "kumamoto-shiden/kumamotoshiden": "9caa5d0a10913485397fa4517577d41c513f67d486f707a567d3efb3cb0fed4d",
-    "kumamoto-toshibus/kumamoto-toshibus": "6efc58d546fa1aa3040d43e747a481f2d63edd5822483d08c23299731c946099",
+    "kumamoto-toshibus/kumamoto-toshibus": "071034b3389468ef7f7a17f9927bec32f3d181b959eb587eb80344b27e588c0d",
     "kumamotodentetsu/kumamotodentetsu": "333aa5d658dead2dd323b1eb8a0e53ac674d1133b54ce7dfb0eec9d7fcfe9230",
-    "kumamotodentetsu/kumamotodentetsu-bus": "56f9dcf4ad5a2218d0d400179776871df929aa14415d798e42b6c839973b10bf",
-    "sankobus/sankobus": "2c9db73b5cfcaf040041908af89ccabf635450aca5d63b8a19a57135ecd21be8",
+    "kumamotodentetsu/kumamotodentetsu-bus": "7c2c41d6a1cd1302400538f2c124e6ce4ceaf7137f20f799ff5588b1643862fb",
+    "sankobus/sankobus": "60cf3cab3d5f585b111bb00471c56fe6b5c2dded325a17a022e58fe4a89ef609",
     "kusutown/kusucommunity-bus": "5c91028ec1c98fff11edd6aaf1518b62837fd858798ce44022d1f44c188ce9d0",
     "nakatsucity/BuzenNakatsu": "a0f726a8419bec2e35892ad6ce422e264e3bb80e1895e6094c495af506e02d86",
     "nakatsucity/Higashitani": "7ca1382945e420e724f095a99d41505ef5a52a3483a49ccfb0bfe31364bb566a",
@@ -579,10 +579,10 @@
     "ext_hiroshima_hatsukaichi": "8879287b2db7dfa7:20261025-20270425",
     "ext_hiroshima_asahi": "506db387c0ed4f87:20261023-20270423",
     "ext_hiroshima_onomichi": "a3581c2450974666:20261116-20270516",
-    "ext_hiroshima_etajima": "8312d2f676dc39f4:20230321-20280331",
-    "ext_hiroshima_chugokubus": "6e42df6783433227:20261001-20270301",
-    "ext_hiroshima_tomotetsu": "60e67db8f854cc8e:20241027-20270301",
-    "ext_hiroshima_ikasa": "42ef5d8b2e6813fe:20261001-20270301",
+    "ext_hiroshima_etajima": "7b121c0c011aec36:20230321-20280331",
+    "ext_hiroshima_chugokubus": "0cadb30bbc0ca4e8:20261001-20270302",
+    "ext_hiroshima_tomotetsu": "2bbbb9bfb937511c:20241027-20270302",
+    "ext_hiroshima_ikasa": "d6129302385badd3:20261001-20270302",
     "ext_miyazaki_hyuga": "e5494e953d2b4600:20260401-20270331",
     "aomori_city": "9702326f1060b56d:20260724-20270723",
     "aomori_comm": "08b6eb87782e580e:20261001-20270930",
@@ -620,7 +620,8 @@
     "nagoya_city": "4684cfddf1272817:20260328-20270430",
     "oita_kotsu": "8acc272368e31f05:20261025-20271025",
     "oita_bus": "b4cd3030e3323f5e:20261001-20271001",
-    "kamenoi": "4a666380b31525fe:20261001-20271001"
+    "kamenoi": "4a666380b31525fe:20261001-20271001",
+    "kagoshima_city": "7962a3b412250016:20261001-20270331"
   },
   "feed_slots": {
     "1": {
@@ -1935,7 +1936,8 @@
     },
     "46": {
       "reserved": [
-        541
+        541,
+        901
       ],
       "feeds": {
         "kagoshimacity/aibus": 541,
