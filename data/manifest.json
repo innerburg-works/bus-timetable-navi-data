@@ -466,7 +466,7 @@
     {
       "pref": 6,
       "name": "山形県",
-      "pole_count": 5719,
+      "pole_count": 5713,
       "index_url": "data/index/pref_06.json",
       "timetable_base": "data/timetables/pref_06",
       "bounds": {
@@ -585,21 +585,21 @@
           "license": "CC BY 4.0"
         },
         {
-          "id": "新庄市（新庄市営バス）",
-          "name": "新庄市（新庄市営バス）",
-          "pole_count": 137,
-          "rt": false,
-          "valid_from": "20260401",
-          "valid_to": "20270331",
-          "license": "CC BY 4.0"
-        },
-        {
           "id": "山形県小国町（小国町営バス）",
           "name": "山形県小国町（小国町営バス）",
           "pole_count": 133,
           "rt": false,
           "valid_from": "20260701",
           "valid_to": "20270630",
+          "license": "CC BY 4.0"
+        },
+        {
+          "id": "新庄市（新庄市営バス）",
+          "name": "新庄市（新庄市営バス）",
+          "pole_count": 131,
+          "rt": false,
+          "valid_from": "20261130",
+          "valid_to": "20271129",
           "license": "CC BY 4.0"
         },
         {
@@ -1411,8 +1411,8 @@
           "name": "東京都交通局（都営バス）",
           "pole_count": 3593,
           "rt": true,
-          "valid_from": "20261129",
-          "valid_to": "20291128",
+          "valid_from": "20261130",
+          "valid_to": "20291129",
           "license": "CC BY 4.0"
         },
         {
@@ -3374,7 +3374,7 @@
           "pole_count": 921,
           "rt": false,
           "valid_from": "20261007",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
         {
@@ -3383,7 +3383,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
         {
@@ -3392,7 +3392,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
         {
@@ -3401,7 +3401,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
         {
@@ -3419,7 +3419,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261017",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
         {
@@ -3437,7 +3437,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
         {
@@ -3446,7 +3446,7 @@
           "pole_count": 365,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
         {
@@ -3473,7 +3473,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270301",
+          "valid_to": "20270302",
           "license": "CC BY 4.0"
         },
         {
@@ -4330,7 +4330,7 @@
     {
       "pref": 31,
       "name": "鳥取県",
-      "pole_count": 4318,
+      "pole_count": 4317,
       "index_url": "data/index/pref_31.json",
       "timetable_base": "data/timetables/pref_31",
       "bounds": {
@@ -4429,7 +4429,7 @@
         {
           "id": "ext_tottori_yazu",
           "name": "八頭町営バス（やずバス）",
-          "pole_count": 164,
+          "pole_count": 163,
           "rt": false,
           "valid_from": "20260901",
           "valid_to": "20270228",
@@ -4542,8 +4542,8 @@
           "name": "宇野自動車（路線バス）",
           "pole_count": 594,
           "rt": true,
-          "valid_from": "20261120",
-          "valid_to": "20271119",
+          "valid_from": "20261130",
+          "valid_to": "20271129",
           "area": "岡山市・備前方面",
           "license": "CC BY 4.0",
           "attribution": "宇野自動車（ODPT 公開データ）",
@@ -4722,7 +4722,7 @@
           "pole_count": 1318,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270302",
+          "valid_to": "20270303",
           "area": "福山・尾道・府中",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・中国バス（CC0）",
@@ -4770,7 +4770,7 @@
           "pole_count": 665,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270302",
+          "valid_to": "20270303",
           "area": "福山・笠岡・井原",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・井笠バスカンパニー（CC0）",
@@ -4794,7 +4794,7 @@
           "pole_count": 544,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270302",
+          "valid_to": "20270303",
           "area": "広島県福山市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・鞆鉄道（CC0）",
@@ -6057,7 +6057,7 @@
           "pole_count": 4621,
           "rt": true,
           "valid_from": "20261104",
-          "valid_to": "20270302",
+          "valid_to": "20270303",
           "license": "CC BY 4.0"
         },
         {
@@ -6066,7 +6066,7 @@
           "pole_count": 628,
           "rt": true,
           "valid_from": "20260606",
-          "valid_to": "20261230",
+          "valid_to": "20270103",
           "license": "CC BY 4.0"
         },
         {
@@ -6075,7 +6075,7 @@
           "pole_count": 561,
           "rt": true,
           "valid_from": "20261129",
-          "valid_to": "20270302",
+          "valid_to": "20270303",
           "license": "CC BY 4.0"
         },
         {
@@ -6355,7 +6355,7 @@
       ]
     }
   ],
-  "generated_at": "2026-11-29T10:16:10+09:00",
+  "generated_at": "2026-11-30T11:00:24+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
