@@ -748,7 +748,7 @@ def run_public_sync(
                     badge_color=feed["badge_color"],
                     allowed_route_types=feed.get("allowed_route_types"),
                     agency_id=feed.get("agency_id"),
-                    feed_period=(validity["valid_from"], validity["valid_to"]) if feed.get("bodik_license_id") or feed.get("hub_agency_id") else None,
+                    feed_period=(validity["valid_from"], validity["valid_to"]) if feed.get("bodik_license_id") or feed.get("hub_agency_id") or feed.get("respect_feed_period") else None,
                     include_fares=fid != "nagoya_city",  # 市営のゾーンから乗降時の支払い方法は判定できない。
                 )
                 new_poles = conv.get("poles", [])

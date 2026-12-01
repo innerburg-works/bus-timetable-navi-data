@@ -15,6 +15,8 @@
      公開 GitHub Pages には配置せず、iOSアプリ内 `Web/data/bundled_odpt/`（zlib圧縮）へ同梱する対象。
 """
 
+from regional_expansion_feeds import REGIONAL_EXPANSION_FEEDS
+
 import urllib.parse
 from typing import Dict, List, Optional
 
@@ -82,6 +84,7 @@ for feed in HUB_FEEDS:
 
 EXTRA_PUBLIC_FEEDS: List[Dict] = [
     *HUB_FEEDS,
+    *REGIONAL_EXPANSION_FEEDS,
     city_bus_feed("nagoya_city", 23, 901, "名古屋市バス", "名古屋市・周辺",
                   "231002_7109030000_bus-gtfs-jp", "3000020231002", "https://www.kotsu.city.nagoya.jp/", municipal=True),
     city_bus_feed("kagoshima_city", 46, 901, "鹿児島市営バス", "鹿児島市",

@@ -337,16 +337,28 @@
     {
       "pref": 3,
       "name": "岩手県",
-      "pole_count": 1077,
+      "pole_count": 2550,
       "index_url": "data/index/pref_03.json",
       "timetable_base": "data/timetables/pref_03",
       "bounds": {
-        "min_lat": 38.78414,
-        "max_lat": 39.70405,
-        "min_lng": 140.91836,
-        "max_lng": 141.44935
+        "min_lat": 35.46528,
+        "max_lat": 40.84628,
+        "min_lng": 139.5856,
+        "max_lng": 142.03766
       },
       "operators": [
+        {
+          "id": "hub_iwate_kenpoku",
+          "name": "岩手県北バス",
+          "pole_count": 1473,
+          "rt": false,
+          "valid_from": "20261201",
+          "valid_to": "20270331",
+          "area": "岩手県北バス",
+          "license": "CC BY 4.0",
+          "attribution": "岩手県北バス・ジョルダン 公共交通データHUBシステムのGTFSを加工（CC BY 4.0）",
+          "official_url": "https://www.ptd-hs.jp/"
+        },
         {
           "id": "一関市（一関市市営バス）",
           "name": "一関市（一関市市営バス）",
@@ -5105,7 +5117,7 @@
     {
       "pref": 37,
       "name": "香川県",
-      "pole_count": 1428,
+      "pole_count": 2072,
       "index_url": "data/index/pref_37.json",
       "timetable_base": "data/timetables/pref_37",
       "bounds": {
@@ -5115,6 +5127,18 @@
         "max_lng": 134.35706
       },
       "operators": [
+        {
+          "id": "kotoden_bus",
+          "name": "ことでんバス",
+          "pole_count": 644,
+          "rt": false,
+          "valid_from": "20261001",
+          "valid_to": "20270331",
+          "area": "ことでんバス",
+          "license": "CC BY 4.0",
+          "attribution": "ことでんバスのGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "https://www.kotoden.co.jp/publichtm/gtfs/index.html"
+        },
         {
           "id": "三豊市（三豊市コミュニティバス）",
           "name": "三豊市（三豊市コミュニティバス）",
@@ -6050,16 +6074,52 @@
     {
       "pref": 41,
       "name": "佐賀県",
-      "pole_count": 148,
+      "pole_count": 2781,
       "index_url": "data/index/pref_41.json",
       "timetable_base": "data/timetables/pref_41",
       "bounds": {
-        "min_lat": 33.25875,
-        "max_lat": 33.33482,
+        "min_lat": 32.95541,
+        "max_lat": 34.70541,
         "min_lng": 129.77888,
-        "max_lng": 129.90321
+        "max_lng": 135.4907
       },
       "operators": [
+        {
+          "id": "saga_showa",
+          "name": "昭和自動車（昭和バス）",
+          "pole_count": 1231,
+          "rt": false,
+          "valid_from": "20261001",
+          "valid_to": "20270930",
+          "area": "佐賀県・福岡県の一部",
+          "license": "CC BY 4.0",
+          "attribution": "昭和自動車（昭和バス）のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "http://opendata.sagabus.info/"
+        },
+        {
+          "id": "saga_city_bus",
+          "name": "佐賀市交通局（佐賀市営バス）",
+          "pole_count": 699,
+          "rt": false,
+          "valid_from": "20261114",
+          "valid_to": "20271113",
+          "area": "佐賀県・福岡県の一部",
+          "license": "CC BY 4.0",
+          "attribution": "佐賀市交通局（佐賀市営バス）のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "http://opendata.sagabus.info/"
+        },
+        {
+          "id": "saga_yutoku",
+          "name": "祐徳自動車",
+          "pole_count": 623,
+          "rt": false,
+          "valid_from": "20261001",
+          "valid_to": "20270930",
+          "area": "佐賀県・福岡県の一部",
+          "license": "CC BY 4.0",
+          "attribution": "祐徳自動車のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "http://opendata.sagabus.info/"
+        },
         {
           "id": "伊万里市（いまりんバス）",
           "name": "伊万里市（いまりんバス）",
@@ -6068,6 +6128,18 @@
           "valid_from": "20260401",
           "valid_to": "20270331",
           "license": "CC0 1.0"
+        },
+        {
+          "id": "saga_city_community",
+          "name": "佐賀市（コミュニティバス）",
+          "pole_count": 80,
+          "rt": false,
+          "valid_from": "20260901",
+          "valid_to": "20270831",
+          "area": "佐賀県・福岡県の一部",
+          "license": "CC BY 4.0",
+          "attribution": "佐賀市（コミュニティバス）のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "http://opendata.sagabus.info/"
         }
       ]
     },
@@ -6421,7 +6493,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-01T18:27:28+09:00",
+  "generated_at": "2026-12-01T22:03:10+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
