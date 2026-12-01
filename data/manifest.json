@@ -4,16 +4,68 @@
     {
       "pref": 1,
       "name": "北海道",
-      "pole_count": 572,
+      "pole_count": 3913,
       "index_url": "data/index/pref_01.json",
       "timetable_base": "data/timetables/pref_01",
       "bounds": {
-        "min_lat": 42.97436,
-        "max_lat": 43.57284,
+        "min_lat": 42.78655,
+        "max_lat": 45.52232,
         "min_lng": 140.32721,
         "max_lng": 145.81131
       },
       "operators": [
+        {
+          "id": "dohoku_bus",
+          "name": "道北バス",
+          "pole_count": 1446,
+          "rt": false,
+          "valid_from": "20261201",
+          "valid_to": "20270331",
+          "area": "道北バス",
+          "license": "CC BY 4.0",
+          "attribution": "道北バス・HODaP配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "https://www.dohokubus.com/",
+          "source_url": "https://ckan.hoda.jp/dataset/gtfs-data/resource/a89a7707-f346-45e7-8f98-0da0f3332531"
+        },
+        {
+          "id": "asahikawa_denki",
+          "name": "旭川電気軌道",
+          "pole_count": 754,
+          "rt": false,
+          "valid_from": "20261129",
+          "valid_to": "20281128",
+          "area": "旭川電気軌道",
+          "license": "CC BY 4.0",
+          "attribution": "旭川電気軌道・HODaP配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "https://www.asahikawa-denkikidou.jp/",
+          "source_url": "https://ckan.hoda.jp/dataset/gtfs-data/resource/41ea2ac6-c6e4-47b2-9c1c-b482feaee17c"
+        },
+        {
+          "id": "engan_bus",
+          "name": "沿岸バス",
+          "pole_count": 635,
+          "rt": false,
+          "valid_from": "20261201",
+          "valid_to": "20270531",
+          "area": "沿岸バス",
+          "license": "CC BY 4.0",
+          "attribution": "沿岸バス・ジョルダン株式会社・HODaP配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "https://www.engan-bus.co.jp/",
+          "source_url": "https://ckan.hoda.jp/dataset/gtfs-data/resource/0dd30c37-4d45-4a23-8f86-12b74f6e65e1"
+        },
+        {
+          "id": "soya_bus",
+          "name": "宗谷バス",
+          "pole_count": 317,
+          "rt": false,
+          "valid_from": "20260405",
+          "valid_to": "20270403",
+          "area": "宗谷バス",
+          "license": "CC BY 4.0",
+          "attribution": "宗谷バス・ジョルダン株式会社・HODaP配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "https://www.soyabus.co.jp/",
+          "source_url": "https://ckan.hoda.jp/dataset/gtfs-data/resource/04e3efd7-29fd-4295-ab8d-d27933f94bbc"
+        },
         {
           "id": "根室交通株式会社",
           "name": "根室交通株式会社",
@@ -22,6 +74,19 @@
           "valid_from": "20260526",
           "valid_to": "20270525",
           "license": "CC0 1.0"
+        },
+        {
+          "id": "niseko_bus",
+          "name": "ニセコバス",
+          "pole_count": 189,
+          "rt": false,
+          "valid_from": "20261128",
+          "valid_to": "20270925",
+          "area": "ニセコバス",
+          "license": "CC BY 4.0",
+          "attribution": "ニセコバス・HODaP配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "https://www.nisekobus.co.jp/",
+          "source_url": "https://ckan.hoda.jp/dataset/gtfs-data/resource/c46f9cd8-4c92-42eb-89a5-26e3fabb1dce"
         },
         {
           "id": "石狩湾新港地域公共交通サービス推進協議会（石狩市AIデマンド交通「いつモ」）",
@@ -436,7 +501,7 @@
     {
       "pref": 5,
       "name": "秋田県",
-      "pole_count": 751,
+      "pole_count": 1779,
       "index_url": "data/index/pref_05.json",
       "timetable_base": "data/timetables/pref_05",
       "bounds": {
@@ -446,6 +511,19 @@
         "max_lng": 140.79828
       },
       "operators": [
+        {
+          "id": "akita_chuo",
+          "name": "秋田中央交通",
+          "pole_count": 1028,
+          "rt": false,
+          "valid_from": "20261125",
+          "valid_to": "20270525",
+          "area": "秋田中央交通",
+          "license": "CC BY 4.0",
+          "attribution": "秋田中央交通・秋田県バス協会配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "https://www.akita-chuoukotsu.co.jp/",
+          "source_url": "https://www.akita-bus.or.jp/pages/38/"
+        },
         {
           "id": "羽後交通株式会社（羽後交通（本荘地区））",
           "name": "羽後交通株式会社（羽後交通（本荘地区））",
@@ -1817,7 +1895,7 @@
     {
       "pref": 15,
       "name": "新潟県",
-      "pole_count": 1252,
+      "pole_count": 1297,
       "index_url": "data/index/pref_15.json",
       "timetable_base": "data/timetables/pref_15",
       "bounds": {
@@ -1871,6 +1949,19 @@
           "valid_from": "20261006",
           "valid_to": "20271005",
           "license": "CC BY 4.0"
+        },
+        {
+          "id": "niigata_toki_liner",
+          "name": "新潟交通（ときライナー）",
+          "pole_count": 45,
+          "rt": false,
+          "valid_from": "20260401",
+          "valid_to": "20270505",
+          "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
+          "license": "CC BY 4.0",
+          "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+          "official_url": "https://www.niigata-kotsu.co.jp/",
+          "source_url": "https://loc.bus-vision.jp/toki-liner/view/opendataNiigata.html"
         }
       ]
     },
@@ -6089,7 +6180,7 @@
           "name": "昭和自動車（昭和バス）",
           "pole_count": 1231,
           "rt": false,
-          "valid_from": "20261001",
+          "valid_from": "20261114",
           "valid_to": "20270930",
           "area": "佐賀県・福岡県の一部",
           "license": "CC BY 4.0",
@@ -6113,7 +6204,7 @@
           "name": "祐徳自動車",
           "pole_count": 623,
           "rt": false,
-          "valid_from": "20261001",
+          "valid_from": "20261114",
           "valid_to": "20270930",
           "area": "佐賀県・福岡県の一部",
           "license": "CC BY 4.0",
@@ -6134,7 +6225,7 @@
           "name": "佐賀市（コミュニティバス）",
           "pole_count": 80,
           "rt": false,
-          "valid_from": "20260901",
+          "valid_from": "20261114",
           "valid_to": "20270831",
           "area": "佐賀県・福岡県の一部",
           "license": "CC BY 4.0",
@@ -6462,16 +6553,42 @@
     {
       "pref": 47,
       "name": "沖縄県",
-      "pole_count": 191,
+      "pole_count": 1570,
       "index_url": "data/index/pref_47.json",
       "timetable_base": "data/timetables/pref_47",
       "bounds": {
         "min_lat": 26.11363,
         "max_lat": 26.7103,
-        "min_lng": 127.65116,
-        "max_lng": 128.02451
+        "min_lng": 127.65107,
+        "max_lng": 128.04282
       },
       "operators": [
+        {
+          "id": "okinawa_bus",
+          "name": "沖縄バス",
+          "pole_count": 948,
+          "rt": false,
+          "valid_from": "20261125",
+          "valid_to": "20270331",
+          "area": "沖縄バス",
+          "license": "CC BY 4.0",
+          "attribution": "バス時刻表ナビはOTTOP・沖縄バスのGTFSデータを改変して利用しています（CC BY 4.0）",
+          "official_url": "http://okinawabus.com/wp/",
+          "source_url": "https://www.ottop.org/gtfs-opendata"
+        },
+        {
+          "id": "toyo_bus",
+          "name": "東陽バス",
+          "pole_count": 431,
+          "rt": false,
+          "valid_from": "20261104",
+          "valid_to": "20270331",
+          "area": "東陽バス",
+          "license": "CC BY 4.0",
+          "attribution": "バス時刻表ナビはOTTOP・東陽バスのGTFSデータを改変して利用しています（CC BY 4.0）",
+          "official_url": "https://toyo-bus.com/",
+          "source_url": "https://www.ottop.org/gtfs-opendata"
+        },
         {
           "id": "八重瀬町（八重瀬町バス）",
           "name": "八重瀬町（八重瀬町バス）",
@@ -6493,7 +6610,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-01T22:19:00+09:00",
+  "generated_at": "2026-12-01T22:57:15+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
