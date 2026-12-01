@@ -2,7 +2,7 @@
   "catalog_sha256": "a0d91aca72b40e78861f82c50d94bfca27bf126b76b56d048be77f445bb43d00",
   "toei_sha256": "002bb324a0505dcbd9bd5d284a79055a217bc9edb67d93ce9fe0b454c1d29164",
   "patches_sha256": "62f8c3c32c405a805e26f989108eeb7a1641b14bcf2199b80dfb1e76ac9eef3c",
-  "extra_feeds_sha256": "1de16c5ba98e7e881f94ee6ac0eb930c0f1923c94404e5c2220d0c8e8826149b",
+  "extra_feeds_sha256": "a1e6fa41f6c232effb6e53d77ea33017e62a11d46e5ddf6b9b99d68d105304a6",
   "feed_versions": {
     "gan-wu/shiokazeline": "3b922768ddde04303b3b6eb8f0dead77e3878fd257ed3eff8ead3825396c2814",
     "ishikariwanshinko/on-demandtransit_itsumo": "6346709b2876db789958cb116699af7e5d674ea7bf934d4bd02d44120b496a44",
@@ -581,8 +581,8 @@
     "ext_hiroshima_hatsukaichi": "8879287b2db7dfa7:20261025-20270425",
     "ext_hiroshima_asahi": "506db387c0ed4f87:20261023-20270423",
     "ext_hiroshima_onomichi": "a3581c2450974666:20261116-20270516",
-    "ext_hiroshima_etajima": "299fc85890be12a2:20230321-20280331",
-    "ext_hiroshima_chugokubus": "d65391fd477229ea:20261001-20270304",
+    "ext_hiroshima_etajima": "1004d03bd5be5c45:20230321-20280331",
+    "ext_hiroshima_chugokubus": "fdd14d63008bf970:20261001-20270304",
     "ext_hiroshima_tomotetsu": "f9583765b4217cdc:20241027-20270304",
     "ext_hiroshima_ikasa": "2278e7d18d1d31db:20261001-20270304",
     "ext_miyazaki_hyuga": "e5494e953d2b4600:20260401-20270331",
@@ -623,7 +623,11 @@
     "oita_kotsu": "b63fb20d7b0bb173:20261201-20271201",
     "oita_bus": "b4cd3030e3323f5e:20261001-20271001",
     "kamenoi": "4a666380b31525fe:20261001-20271001",
-    "kagoshima_city": "7962a3b412250016:20261001-20270331"
+    "kagoshima_city": "7962a3b412250016:20261001-20270331",
+    "hub_aizu": "b519746e611c5dbb:20261101-20270430",
+    "hub_kantobus": "4d85ee7bbc58beff:20261201-20271129",
+    "hub_fukushima": "761b81664e42ac27:20261201-20270131",
+    "hub_ibaraki": "159e1577c2c47394:20261101-20270430"
   },
   "feed_slots": {
     "1": {
@@ -807,7 +811,9 @@
         70,
         71,
         72,
-        73
+        73,
+        910,
+        911
       ],
       "feeds": {
         "motomiyacity/motomiyashibus": 70,
@@ -823,7 +829,8 @@
         76,
         77,
         78,
-        81
+        81,
+        910
       ],
       "feeds": {
         "hitachinakacity/Hitachinaka-smileaozorabus": 74,
@@ -844,7 +851,8 @@
         85,
         86,
         87,
-        88
+        88,
+        910
       ],
       "feeds": {
         "ashikagacity/Ashikaga-route-bus": 82,
