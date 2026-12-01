@@ -162,8 +162,11 @@ def inspect_gtfs_zip_validity(zip_path: Path, ref_ymd: Optional[str] = None, age
 
         if agency_id:
             # 県公開ZIPには feed_end_date より後の祝日例外もある。
-            info["valid_from"] = fi_rows[0].get("feed_start_date", "") if fi_rows else ""
-            info["valid_to"] = fi_rows[0].get("feed_end_date", "") if fi_rows else ""
+            # Some public feeds (e.g. Asahikawa) leave both feed dates blank.
+            # Retain the calendar-derived range unless an explicit feed bound exists.
+            fi = fi_rows[0] if fi_rows else {}
+            info["valid_from"] = fi.get("feed_start_date") or info["valid_from"]
+            info["valid_to"] = fi.get("feed_end_date") or info["valid_to"]
 
         # 指定日 ref の有効 service_id と便数を計算
         try:
@@ -322,6 +325,7 @@ def acquire_feed_zip(
         return acquire_bodik_city_feed(feed, raw_dir, ref, cached_raw_dir if use_cached_raw else None)
 
     urls = sendai_urls_on(ref) if fid == "sendai" else list(feed.get("urls", []))
+    period_agency = feed.get("agency_id") if feed.get("respect_feed_period") else None
     dest = raw_dir / f"extra_{fid}.zip"
     if fid == "sendai":
         # A ZIP calendar can overlap the next official edition. Key the cache by edition.
@@ -340,7 +344,7 @@ def acquire_feed_zip(
         for cand in candidates:
             if cand.exists() and cand.stat().st_size > 500:
                 try:
-                    val = inspect_gtfs_zip_validity(cand, ref_ymd=ref)
+                    val = inspect_gtfs_zip_validity(cand, ref_ymd=ref, agency_id=period_agency)
                     if fid == "sendai" and not val["trip_count_on_ref"]:
                         continue
                     if cand != dest:
@@ -355,7 +359,7 @@ def acquire_feed_zip(
             urls.insert(0, dynamic_url)
 
     matched_url, err = download_zip_with_auth(urls, dest, api_key=api_key)
-    cur_val = inspect_gtfs_zip_validity(dest, ref_ymd=ref) if matched_url else {}
+    cur_val = inspect_gtfs_zip_validity(dest, ref_ymd=ref, agency_id=period_agency) if matched_url else {}
 
     if fid == "sendai" and matched_url and not cur_val["trip_count_on_ref"]:
         return None, matched_url, cur_val, f"仙台市営の{ref}有効便が0件"
@@ -366,7 +370,7 @@ def acquire_feed_zip(
         fut_dest = raw_dir / f"extra_{fid}_future.zip"
         fut_url, _ = download_zip_with_auth(future_urls, fut_dest, api_key=api_key)
         if fut_url:
-            fut_val = inspect_gtfs_zip_validity(fut_dest, ref_ymd=ref)
+            fut_val = inspect_gtfs_zip_validity(fut_dest, ref_ymd=ref, agency_id=period_agency)
             use_future = False
             if not matched_url:
                 use_future = True
@@ -486,6 +490,7 @@ def summarize_pref_operators(poles: List[Dict], feed_meta_by_prefix: Dict[str, D
                 "license": p.get("feed_license") or (matched_feed.get("license", "") if matched_feed else ""),
                 "attribution": p.get("feed_attribution") or (matched_feed.get("attribution", "") if matched_feed else ""),
                 "official_url": p.get("feed_official_url") or (matched_feed.get("official_url", "") if matched_feed else ""),
+                "source_url": p.get("feed_source_url") or (matched_feed.get("source_url", "") if matched_feed else ""),
             }
             by_op[key] = rec
         rec["pole_count"] += 1
@@ -521,6 +526,8 @@ def summarize_pref_operators(poles: List[Dict], feed_meta_by_prefix: Dict[str, D
             item["attribution"] = rec["attribution"]
         if rec["official_url"]:
             item["official_url"] = rec["official_url"]
+        if rec["source_url"]:
+            item["source_url"] = rec["source_url"]
         out.append(item)
     return out
 
@@ -782,6 +789,8 @@ def run_public_sync(
                 p["feed_license"] = feed["license"]
                 p["feed_attribution"] = feed["attribution"]
                 p["feed_official_url"] = feed["official_url"]
+                if feed.get("source_url"):
+                    p["feed_source_url"] = feed["source_url"]
                 if validity.get("valid_from"):
                     p["feed_valid_from"] = validity["valid_from"]
                 if validity.get("valid_to"):
