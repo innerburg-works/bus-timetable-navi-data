@@ -77,6 +77,7 @@ jobs:
       - name: Commit and push generated data
         if: steps.versions.outputs.changed == 'true'
         run: |
+          python3 scripts/reconcile_spot_boarding.py --published-data-dir data --new-index-dir "$GTFS_SITE_DIR/data/index"
           for dir in index timetables routes i18n; do
             rsync -a --delete "$GTFS_SITE_DIR/data/$dir/" "data/$dir/"
           done
