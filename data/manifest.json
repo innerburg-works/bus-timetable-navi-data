@@ -774,7 +774,7 @@
           "id": "hub_fukushima",
           "name": "福島交通",
           "pole_count": 3935,
-          "rt": false,
+          "rt": true,
           "valid_from": "20261201",
           "valid_to": "20270131",
           "area": "福島交通",
@@ -795,7 +795,7 @@
           "id": "hub_aizu",
           "name": "会津バス",
           "pole_count": 982,
-          "rt": false,
+          "rt": true,
           "valid_from": "20261101",
           "valid_to": "20270430",
           "area": "会津バス",
@@ -930,7 +930,7 @@
           "id": "hub_kantobus",
           "name": "関東自動車",
           "pole_count": 2800,
-          "rt": false,
+          "rt": true,
           "valid_from": "20261201",
           "valid_to": "20271129",
           "area": "関東自動車",
@@ -6421,7 +6421,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-01T17:49:53+09:00",
+  "generated_at": "2026-12-01T17:54:36+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }

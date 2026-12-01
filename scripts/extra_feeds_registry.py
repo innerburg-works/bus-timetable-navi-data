@@ -70,6 +70,8 @@ HUB_FEEDS = [
      "agency_id": "6050001006333", "label": "茨城交通", "default_url": "https://www.ibako.co.jp/"},
 ]
 for feed in HUB_FEEDS:
+    if feed["id"] != "hub_ibaraki":
+        feed["rt_feed"] = feed["id"]
     feed.update(
         pole_prefix=f"nat_p{feed['pref']:02d}_{feed['slot']}_", area=feed["label"],
         official_url="https://www.ptd-hs.jp/", license="CC BY 4.0",
