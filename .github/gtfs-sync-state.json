@@ -2,7 +2,7 @@
   "catalog_sha256": "a0d91aca72b40e78861f82c50d94bfca27bf126b76b56d048be77f445bb43d00",
   "toei_sha256": "002bb324a0505dcbd9bd5d284a79055a217bc9edb67d93ce9fe0b454c1d29164",
   "patches_sha256": "62f8c3c32c405a805e26f989108eeb7a1641b14bcf2199b80dfb1e76ac9eef3c",
-  "extra_feeds_sha256": "8b6a86a518e84c4c9d5c46a457ba53be97087ad9ac746a4c04610e52fa9f888b",
+  "extra_feeds_sha256": "c9e7d7573d4051c13557cb441171e4dbdbbbf7184d2aeb4a450725ff3ef41bb6",
   "feed_versions": {
     "gan-wu/shiokazeline": "3b922768ddde04303b3b6eb8f0dead77e3878fd257ed3eff8ead3825396c2814",
     "ishikariwanshinko/on-demandtransit_itsumo": "6346709b2876db789958cb116699af7e5d674ea7bf934d4bd02d44120b496a44",
@@ -570,7 +570,7 @@
     "ext_tottori_kofu": "5fa77db3478ea557:20260901-20270226",
     "ext_hiroshima_hiroden": "ed876e360d6cb2d1:20261027-20270427",
     "ext_hiroshima_hirobus": "60cdec8f0afd0224:20261201-20270601",
-    "ext_hiroshima_hirokou": "ce5f911aaffd43cd:20261201-20270601",
+    "ext_hiroshima_hirokou": "89905a1399283512:20261201-20270601",
     "ext_hiroshima_geiyo": "4526f65b68ce4da3:20261201-20270601",
     "ext_hiroshima_bihoku": "37e2917c920d903e:20261012-20270412",
     "ext_hiroshima_jrbus": "91df6eda43812d5a:20261025-20270425",
@@ -581,10 +581,10 @@
     "ext_hiroshima_hatsukaichi": "8879287b2db7dfa7:20261025-20270425",
     "ext_hiroshima_asahi": "506db387c0ed4f87:20261023-20270423",
     "ext_hiroshima_onomichi": "a3581c2450974666:20261116-20270516",
-    "ext_hiroshima_etajima": "771248f834f6c671:20230321-20280331",
+    "ext_hiroshima_etajima": "ea3104b73291cbd6:20230321-20280331",
     "ext_hiroshima_chugokubus": "d65391fd477229ea:20261001-20270304",
-    "ext_hiroshima_tomotetsu": "4284ae4309059eaf:20241027-20270304",
-    "ext_hiroshima_ikasa": "b3aa1a1593f71b5c:20261001-20270304",
+    "ext_hiroshima_tomotetsu": "f9583765b4217cdc:20241027-20270304",
+    "ext_hiroshima_ikasa": "2278e7d18d1d31db:20261001-20270304",
     "ext_miyazaki_hyuga": "e5494e953d2b4600:20260401-20270331",
     "aomori_city": "da03242addd12464:20261201-20271130",
     "aomori_comm": "08b6eb87782e580e:20261001-20270930",
@@ -627,7 +627,13 @@
     "hub_aizu": "b519746e611c5dbb:20261101-20270430",
     "hub_kantobus": "4d85ee7bbc58beff:20261201-20271129",
     "hub_fukushima": "761b81664e42ac27:20261201-20270131",
-    "hub_ibaraki": "159e1577c2c47394:20261101-20270430"
+    "hub_ibaraki": "159e1577c2c47394:20261101-20270430",
+    "kotoden_bus": "6c2b1c419d05b9aa:20261001-20270331",
+    "saga_city_bus": "4457e22cf2da0e7c:20260901-20271113",
+    "saga_showa": "4457e22cf2da0e7c:20260901-20271113",
+    "saga_yutoku": "4457e22cf2da0e7c:20260901-20271113",
+    "saga_city_community": "4457e22cf2da0e7c:20260901-20271113",
+    "hub_iwate_kenpoku": "1c8fdc52b44e2569:20261201-20270331"
   },
   "feed_slots": {
     "1": {
@@ -708,7 +714,8 @@
       "reserved": [
         31,
         32,
-        33
+        33,
+        910
       ],
       "feeds": {
         "hanamakicity/hanamaki": 31,
@@ -1674,7 +1681,8 @@
         426,
         427,
         428,
-        429
+        429,
+        910
       ],
       "feeds": {
         "kanonjicity/kanonjishi-noriaibus": 424,
@@ -1883,7 +1891,11 @@
     },
     "41": {
       "reserved": [
-        522
+        522,
+        910,
+        911,
+        912,
+        913
       ],
       "feeds": {
         "imaricity/imarinbus": 522
