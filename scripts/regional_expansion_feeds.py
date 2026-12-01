@@ -5,7 +5,7 @@ def public_feed(fid, pref, slot, label, agency, url, official, *, municipal=Fals
     return dict(id=fid, pref=pref, label=label, area="佐賀県・福岡県の一部" if fid.startswith("saga_") else label,
                 pole_prefix=f"nat_p{pref:02d}_{slot}_", agency_id=agency,
                 urls=[url], official_url=official, default_url=official,
-                license="CC BY 4.0", attribution=f"{label}のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
+                license="CC BY 4.0", attribution=f"{'佐賀県・' if fid.startswith('saga_') else ''}{label}のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
                 operator_type="public" if municipal else "private",
                 operator_short="市営" if municipal else label, badge_color="#1d4ed8" if municipal else "#496151",
                 allowed_route_types=["3"], respect_feed_period=True, required=True)
