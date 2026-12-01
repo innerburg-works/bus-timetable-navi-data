@@ -64,7 +64,7 @@ def assign_feed_slots(items: list, previous: dict, data_dir: Path) -> dict:
 
     for feed in EXTRA_PUBLIC_FEEDS:
         match = re.fullmatch(r"nat_p(\d{2})_(\d{3})_", feed["pole_prefix"])
-        if match and feed.get("bodik_license_id"):
+        if match and (feed.get("bodik_license_id") or feed.get("hub_agency_id")):
             group = slots.setdefault(str(int(match[1])), {"reserved": [], "feeds": {}})
             slot = int(match[2])
             if slot in group["feeds"].values():
@@ -111,6 +111,8 @@ def check_extra_public_feeds(raw_dir: Path, ref_ymd: Optional[str] = None) -> tu
                 "url": matched_url, "sig": sig,
             })
         else:
+            if feed.get("hub_agency_id"):
+                raise RuntimeError(f"{feed['label']}: {err}")
             details.append({
                 "id": fid, "pref": feed["pref"], "label": feed["label"],
                 "status": "error", "error": err,

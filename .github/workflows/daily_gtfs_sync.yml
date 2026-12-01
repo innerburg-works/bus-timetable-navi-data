@@ -22,6 +22,7 @@ jobs:
     timeout-minutes: 45
     env:
       GTFS_STATE: .github/gtfs-sync-state.json
+      PTD_HS_API_KEY: ${{ secrets.PTD_HS_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

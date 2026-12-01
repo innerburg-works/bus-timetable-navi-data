@@ -57,7 +57,29 @@ def city_bus_feed(fid, pref, slot, name, area, package, agency_id, website, muni
     }
 
 
+# Michinori's HUB data uses CC BY 4.0. Numeric slots stay stable across catalog changes.
+# https://www.pref.tochigi.lg.jp/h03/sktk/documents/210909michinorihd.pdf (p.54)
+HUB_FEEDS = [
+    {"id": "hub_aizu", "pref": 7, "slot": 910, "hub_agency_id": "0702",
+     "agency_id": "9380001001389", "label": "会津バス", "default_url": "https://www.aizubus.com/"},
+    {"id": "hub_kantobus", "pref": 9, "slot": 910, "hub_agency_id": "0904",
+     "agency_id": "5060001001128", "label": "関東自動車", "default_url": "https://www.kantobus.co.jp/"},
+    {"id": "hub_fukushima", "pref": 7, "slot": 911, "hub_agency_id": "0704",
+     "agency_id": "9380001001389", "label": "福島交通", "default_url": "https://www.fukushima-koutu.co.jp/"},
+    {"id": "hub_ibaraki", "pref": 8, "slot": 910, "hub_agency_id": "0806",
+     "agency_id": "6050001006333", "label": "茨城交通", "default_url": "https://www.ibako.co.jp/"},
+]
+for feed in HUB_FEEDS:
+    feed.update(
+        pole_prefix=f"nat_p{feed['pref']:02d}_{feed['slot']}_", area=feed["label"],
+        official_url="https://www.ptd-hs.jp/", license="CC BY 4.0",
+        attribution=feed["label"] + "・ジョルダン 公共交通データHUBシステムのGTFSを加工",
+        operator_type="private", operator_short=feed["label"], badge_color="#496151",
+        allowed_route_types=["3"], dedup_org_keywords=[feed["label"]],
+    )
+
 EXTRA_PUBLIC_FEEDS: List[Dict] = [
+    *HUB_FEEDS,
     city_bus_feed("nagoya_city", 23, 901, "名古屋市バス", "名古屋市・周辺",
                   "231002_7109030000_bus-gtfs-jp", "3000020231002", "https://www.kotsu.city.nagoya.jp/", municipal=True),
     city_bus_feed("kagoshima_city", 46, 901, "鹿児島市営バス", "鹿児島市",

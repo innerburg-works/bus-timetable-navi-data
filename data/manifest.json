@@ -760,16 +760,28 @@
     {
       "pref": 7,
       "name": "福島県",
-      "pole_count": 1558,
+      "pole_count": 6475,
       "index_url": "data/index/pref_07.json",
       "timetable_base": "data/timetables/pref_07",
       "bounds": {
-        "min_lat": 36.87927,
-        "max_lat": 37.57997,
-        "min_lng": 139.68784,
+        "min_lat": 36.80004,
+        "max_lat": 37.92262,
+        "min_lng": 139.38141,
         "max_lng": 141.03424
       },
       "operators": [
+        {
+          "id": "hub_fukushima",
+          "name": "福島交通",
+          "pole_count": 3935,
+          "rt": false,
+          "valid_from": "20261201",
+          "valid_to": "20270131",
+          "area": "福島交通",
+          "license": "CC BY 4.0",
+          "attribution": "福島交通・ジョルダン 公共交通データHUBシステムのGTFSを加工",
+          "official_url": "https://www.ptd-hs.jp/"
+        },
         {
           "id": "新常磐交通株式会社",
           "name": "新常磐交通株式会社",
@@ -778,6 +790,18 @@
           "valid_from": "20260401",
           "valid_to": "20270430",
           "license": "CC BY 4.0"
+        },
+        {
+          "id": "hub_aizu",
+          "name": "会津バス",
+          "pole_count": 982,
+          "rt": false,
+          "valid_from": "20261101",
+          "valid_to": "20270430",
+          "area": "会津バス",
+          "license": "CC BY 4.0",
+          "attribution": "会津バス・ジョルダン 公共交通データHUBシステムのGTFSを加工",
+          "official_url": "https://www.ptd-hs.jp/"
         },
         {
           "id": "本宮市（本宮市コミュニティバス）",
@@ -811,16 +835,28 @@
     {
       "pref": 8,
       "name": "茨城県",
-      "pole_count": 1187,
+      "pole_count": 3274,
       "index_url": "data/index/pref_08.json",
       "timetable_base": "data/timetables/pref_08",
       "bounds": {
         "min_lat": 35.84718,
-        "max_lat": 36.4527,
+        "max_lat": 36.89637,
         "min_lng": 139.82209,
-        "max_lng": 140.61943
+        "max_lng": 140.72355
       },
       "operators": [
+        {
+          "id": "hub_ibaraki",
+          "name": "茨城交通",
+          "pole_count": 2087,
+          "rt": false,
+          "valid_from": "20261101",
+          "valid_to": "20270430",
+          "area": "茨城交通",
+          "license": "CC BY 4.0",
+          "attribution": "茨城交通・ジョルダン 公共交通データHUBシステムのGTFSを加工",
+          "official_url": "https://www.ptd-hs.jp/"
+        },
         {
           "id": "ひたちなか市（ひたちなか市スマイルあおぞらバス）",
           "name": "ひたちなか市（ひたちなか市スマイルあおぞらバス）",
@@ -880,16 +916,28 @@
     {
       "pref": 9,
       "name": "栃木県",
-      "pole_count": 1654,
+      "pole_count": 4454,
       "index_url": "data/index/pref_09.json",
       "timetable_base": "data/timetables/pref_09",
       "bounds": {
         "min_lat": 36.27158,
-        "max_lat": 37.09721,
+        "max_lat": 37.12576,
         "min_lng": 139.36405,
         "max_lng": 140.25633
       },
       "operators": [
+        {
+          "id": "hub_kantobus",
+          "name": "関東自動車",
+          "pole_count": 2800,
+          "rt": false,
+          "valid_from": "20261201",
+          "valid_to": "20271129",
+          "area": "関東自動車",
+          "license": "CC BY 4.0",
+          "attribution": "関東自動車・ジョルダン 公共交通データHUBシステムのGTFSを加工",
+          "official_url": "https://www.ptd-hs.jp/"
+        },
         {
           "id": "大田原市（大田原市営バス）",
           "name": "大田原市（大田原市営バス）",
@@ -6373,7 +6421,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-01T17:14:46+09:00",
+  "generated_at": "2026-12-01T17:37:43+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
