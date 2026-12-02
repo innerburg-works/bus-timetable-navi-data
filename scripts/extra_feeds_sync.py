@@ -1123,10 +1123,14 @@ def verify_preservation(published_data_dir: Path, staging_data_dir: Path) -> Tup
         pcode = int(p["pref"])
         pub_poles = load_pref_poles_plain(published_data_dir, pcode)
         pub_public_ops: Counter = Counter()
+        catalog_poles_by_operator = defaultdict(set)
         for pid, pole in pub_poles.items():
             if pid.startswith(NON_PUBLIC_POLE_PREFIXES):
                 continue
-            pub_public_ops[pole.get("operator_name", "?")] += 1
+            name = pole.get("operator_name", "?")
+            pub_public_ops[name] += 1
+            if re.match(r"^nat_p\d{2}_\d{3}_", pid):
+                catalog_poles_by_operator[name].add(pid)
         if not pub_public_ops:
             continue
 
@@ -1142,9 +1146,17 @@ def verify_preservation(published_data_dir: Path, staging_data_dir: Path) -> Tup
             issues.append(f"pref_{pcode:02d} leaked {len(leaked)} non-public poles (sample={leaked[0]})")
 
         for op_name, prev_cnt in pub_public_ops.items():
-            cur_cnt = stg_ops.get(op_name, 0)
-            if cur_cnt == 0 and prev_cnt >= 5:
-                issues.append(f"pref_{pcode:02d} operator vanished: {op_name} ({prev_cnt} -> 0)")
+            if stg_ops.get(op_name, 0) or prev_cnt < 5:
+                continue
+            # カタログの表示名が変わっても、固定スロット付きの全乗り場IDが
+            # 同じ新名称で残る場合のみ、事業者名の変更として扱う。
+            previous_ids = catalog_poles_by_operator[op_name]
+            if len(previous_ids) == prev_cnt and previous_ids <= stg_poles.keys():
+                replacement_names = {stg_poles[pid].get("operator_name") for pid in previous_ids}
+                if len(replacement_names) == 1 and all(replacement_names):
+                    print(f"[RENAME] pref_{pcode:02d} {op_name} -> {next(iter(replacement_names))} ({prev_cnt} poles)")
+                    continue
+            issues.append(f"pref_{pcode:02d} operator vanished: {op_name} ({prev_cnt} -> 0)")
 
     return len(issues) == 0, issues
 
