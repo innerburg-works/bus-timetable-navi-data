@@ -1968,7 +1968,7 @@
     {
       "pref": 16,
       "name": "富山県",
-      "pole_count": 4334,
+      "pole_count": 4337,
       "index_url": "data/index/pref_16.json",
       "timetable_base": "data/timetables/pref_16",
       "bounds": {
@@ -2100,7 +2100,7 @@
           "name": "富山市（呉羽いきいきバス）",
           "pole_count": 83,
           "rt": false,
-          "valid_from": "20260401",
+          "valid_from": "20261202",
           "valid_to": "20270331",
           "license": "CC0 1.0"
         },
@@ -2134,9 +2134,9 @@
         {
           "id": "立山町（立山町営バス）",
           "name": "立山町（立山町営バス）",
-          "pole_count": 51,
+          "pole_count": 54,
           "rt": false,
-          "valid_from": "20261013",
+          "valid_from": "20261202",
           "valid_to": "20270331",
           "license": "CC0 1.0"
         },
@@ -2190,7 +2190,7 @@
           "name": "富山市（堀川南地域コミュニティバス）",
           "pole_count": 30,
           "rt": false,
-          "valid_from": "20260401",
+          "valid_from": "20261202",
           "valid_to": "20270331",
           "license": "CC0 1.0"
         },
@@ -5720,7 +5720,7 @@
           "name": "株式会社高知駅前観光（高速バス）",
           "pole_count": 9,
           "rt": false,
-          "valid_from": "20261201",
+          "valid_from": "20261203",
           "valid_to": "20270313",
           "license": "CC BY 4.0"
         },
@@ -6553,7 +6553,7 @@
     {
       "pref": 47,
       "name": "沖縄県",
-      "pole_count": 1570,
+      "pole_count": 1571,
       "index_url": "data/index/pref_47.json",
       "timetable_base": "data/timetables/pref_47",
       "bounds": {
@@ -6566,9 +6566,9 @@
         {
           "id": "okinawa_bus",
           "name": "沖縄バス",
-          "pole_count": 948,
+          "pole_count": 949,
           "rt": false,
-          "valid_from": "20261125",
+          "valid_from": "20261202",
           "valid_to": "20270331",
           "area": "沖縄バス",
           "license": "CC BY 4.0",
@@ -6610,7 +6610,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-02T09:45:05+09:00",
+  "generated_at": "2026-12-03T01:09:18+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
