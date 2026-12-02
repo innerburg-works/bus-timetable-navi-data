@@ -9,5 +9,51 @@
     "after": "08:50",
     "revised_date": "2026-11-30",
     "revised_url": "https://tobus.jp/sp/blsys/stop/time?daydiv=11&dispdiv=0&ln=qjlhyckzaflwif&poleno=8&revised=20261130&routecode=173&stopid=605&ud=1"
+  },
+  {
+    "kind": "service_alert",
+    "pref": 13,
+    "operator_short": "都営",
+    "date": "2026-12-06",
+    "window": ["09:50", "14:30"],
+    "notice_url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026112012921_h.html",
+    "routes": [
+      {
+        "route_codes": ["梅77丙", "梅77丁"]
+      },
+      {
+        "route_codes": ["梅01"],
+        "closed_stops": ["青梅駅前", "仲町", "軍畑駅入口", "沢井駅入口", "鵜の瀬橋入口", "御嶽駅前", "玉堂美術館", "寒山寺", "櫛かんざし美術館前", "柚木町三丁目"]
+      },
+      {
+        "route_codes": ["梅70"],
+        "closed_stops": ["青梅車庫", "青梅車庫前", "上町", "仲町", "青梅駅前", "住吉神社前", "西分二丁目", "西分", "青梅総合高校入口"]
+      },
+      {
+        "route_codes": ["梅74甲", "梅76甲"],
+        "closed_stops": ["裏宿町", "青梅第一中学校前", "多摩高校前", "青梅車庫", "青梅車庫前", "上町", "仲町", "青梅駅前", "住吉神社前", "西分二丁目", "西分", "青梅総合高校入口", "青梅総合高校前", "東青梅駅前", "青梅市役所前", "六万公園前"]
+      },
+      {
+        "route_codes": ["梅76丙"],
+        "closed_stops": ["青梅駅前", "仲町"]
+      },
+      {
+        "route_codes": ["梅77甲"],
+        "exclude_loop_at": "河辺駅北口",
+        "unaffected_destinations": ["河辺駅北口", "妙光院(循環)"],
+        "closed_stops": ["裏宿町", "青梅第一中学校前", "多摩高校前", "青梅車庫", "青梅車庫前", "上町", "仲町", "青梅駅前", "住吉神社前", "西分二丁目", "西分", "青梅総合高校入口"]
+      },
+      {
+        "route_codes": ["梅77乙"],
+        "closed_stops": ["青梅駅前", "仲町", "住吉神社前"]
+      }
+    ]
+  },
+  {
+    "kind": "successor_link",
+    "pref": 20,
+    "operator_name": "長電バス株式会社（長電バス急行）",
+    "date": "2026-12-05",
+    "notice_url": "https://www.nagadenbus.co.jp/news/2026/10/2026-2027.php"
   }
 ]

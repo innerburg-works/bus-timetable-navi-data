@@ -3,7 +3,19 @@
 
 import argparse
 import json
+from datetime import date
 from pathlib import Path
+from unicodedata import normalize
+
+
+def write_shard(path: Path, shard: dict) -> bool:
+    payload = json.dumps(shard, ensure_ascii=False, separators=(",", ":"))
+    if payload == path.read_text(encoding="utf-8"):
+        return False
+    pending_path = path.with_suffix(".json.tmp")
+    pending_path.write_text(payload, encoding="utf-8")
+    pending_path.replace(path)
+    return True
 
 
 def apply_patch(data_dir: Path, patch: dict) -> bool:
@@ -44,14 +56,108 @@ def apply_patch(data_dir: Path, patch: dict) -> bool:
         revised_url=patch["revised_url"],
         timetable_patch=metadata,
     )
-    payload = json.dumps(shard, ensure_ascii=False, separators=(",", ":"))
-    if payload == shard_path.read_text(encoding="utf-8"):
+    if not write_shard(shard_path, shard):
         return False
-    pending_path = shard_path.with_suffix(".json.tmp")
-    pending_path.write_text(payload, encoding="utf-8")
-    pending_path.replace(shard_path)
     print(f"[PATCH] {pole_id}/{route_id}: {before} -> {after} ({patch['revised_date']})")
     return True
+
+
+def service_runs(cal: dict, day: str, weekday: int) -> bool:
+    return day not in cal.get("r", []) and (
+        day in cal.get("a", [])
+        or cal.get("s", "") <= day <= cal.get("e", "99999999")
+        and cal.get("d", "0000000")[weekday] == "1"
+    )
+
+
+def remove_departures(pole: dict, route: dict, day: str, weekday: int, window: list[str] | None) -> int:
+    count = 0
+    calendars = pole["svc_cal"]
+    services = route["svc_times"]
+    for sid, times in list(services.items()):
+        source = calendars[sid]
+        if not service_runs(source, day, weekday):
+            continue
+        kept = [value for value in times if not window[0] <= value <= window[1]] if window else []
+        if times == kept:
+            continue
+        # A service ID can be shared by several routes at this pole.
+        # Give this route its own calendar before removing the date.
+        base_sid = f"patch:{day}:{route['route_id']}:{sid}"
+        calendars[base_sid] = {**source, "r": sorted({*source.get("r", []), day}), "source_sid": sid}
+        services[base_sid] = services.pop(sid)
+        if kept:
+            keep_sid = base_sid + ":remaining"
+            calendars[keep_sid] = {"d": "0000000", "a": [day], "source_sid": sid}
+            services[keep_sid] = kept
+        count += len(times) - len(kept)
+    return count
+
+
+def apply_service_alert(data_dir: Path, patch: dict) -> None:
+    pref = f"pref_{patch['pref']:02d}"
+    folder = data_dir / "timetables" / pref
+    if not folder.is_dir():
+        return
+    alert_day = date.fromisoformat(patch["date"])
+    day = alert_day.strftime("%Y%m%d")
+    affected = {code: group for group in patch["routes"] for code in group["route_codes"]}
+    matched = removed = 0
+    for path in sorted(folder.glob("*.json")):
+        shard = json.loads(path.read_text(encoding="utf-8"))
+        changed = False
+        for pole in shard.values():
+            if pole.get("operator_short") != patch["operator_short"]:
+                continue
+            for route in pole["routes"]:
+                group = affected.get(normalize("NFKC", route["route_name"]).strip())
+                if group is None:
+                    continue
+                loop_origin = group.get("exclude_loop_at")
+                if loop_origin and route.get("origin_stop_name") == loop_origin and (
+                    route.get("destination_stop_name") in group["unaffected_destinations"]
+                ):
+                    continue
+                matched += 1
+                closed = "closed_stops" not in group or pole["stop_name"] in group["closed_stops"]
+                alert = {"date": patch["date"], "notice_url": patch["notice_url"],
+                         "kind": "cancelled" if "closed_stops" not in group else "changed"}
+                changed |= route.get("service_alert") != alert
+                route["service_alert"] = alert
+                if closed and route.get("svc_times"):
+                    count = remove_departures(pole, route, day, alert_day.weekday(),
+                                              patch["window"] if "closed_stops" in group else None)
+                    changed |= bool(count)
+                    removed += count
+        if changed:
+            write_shard(path, shard)
+    if not matched:
+        raise ValueError(f"No routes match the service alert for {pref} on {alert_day}")
+    print(f"[PATCH] {pref} {alert_day}: {matched} route entries, {removed} departures removed")
+
+
+def apply_successor_link(data_dir: Path, patch: dict) -> None:
+    folder = data_dir / "timetables" / f"pref_{patch['pref']:02d}"
+    matched = 0
+    for path in sorted(folder.glob("*.json")):
+        shard = json.loads(path.read_text(encoding="utf-8"))
+        changed = False
+        for pole in shard.values():
+            if pole.get("operator_name") != patch["operator_name"]:
+                continue
+            for route in pole["routes"]:
+                ends = [pole["svc_cal"][sid].get("e", "") for sid in route.get("svc_times", {})]
+                end = pole.get("feed_valid_to") or (max(ends) if ends and all(ends) else "")
+                if not end or end.replace("-", "") >= patch["date"].replace("-", ""):
+                    continue
+                alert = {"date": patch["date"], "notice_url": patch["notice_url"], "kind": "successor"}
+                if route.get("service_alert") != alert or route.get("timetable_url") != patch["notice_url"]:
+                    route.update(service_alert=alert, timetable_url=patch["notice_url"])
+                    changed = True
+                    matched += 1
+        if changed:
+            write_shard(path, shard)
+    print(f"[PATCH] {patch['operator_name']}: {matched} official successor links added")
 
 
 def main() -> None:
@@ -62,7 +168,15 @@ def main() -> None:
     args = parser.parse_args()
     patches = json.loads(args.patches.read_text(encoding="utf-8"))
     for patch in patches:
-        apply_patch(args.data_dir, patch)
+        kind = patch.get("kind", "first_departure")
+        if kind == "service_alert":
+            apply_service_alert(args.data_dir, patch)
+        elif kind == "successor_link":
+            apply_successor_link(args.data_dir, patch)
+        elif kind == "first_departure":
+            apply_patch(args.data_dir, patch)
+        else:
+            raise ValueError(f"Unknown timetable patch: {kind}")
 
 
 if __name__ == "__main__":
