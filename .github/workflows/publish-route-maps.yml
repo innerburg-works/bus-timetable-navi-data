@@ -1,0 +1,73 @@
+name: Publish route maps and sitemaps
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Daily GTFS sync, Update Nationwide Bus GTFS Data, pages-build-deployment, pages build and deployment]
+    branches: [main]
+    types: [completed]
+
+permissions:
+  contents: write
+  pages: read
+
+concurrency:
+  group: published-route-maps
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Determine the currently published data commit
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          status=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '.status')
+          if [[ "$status" != built ]]; then
+            echo "::notice::GitHub Pages is still publishing. Its completion event will retry."
+            exit 0
+          fi
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '.commit')
+          [[ "$sha" =~ ^[a-f0-9]{40}$ ]]
+          pointer="$RUNNER_TEMP/current-route-maps.json"
+          if curl -fsS --max-time 15 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/route-maps/current.json" -o "$pointer" && [[ $(jq -r '.source' "$pointer") == "$sha" ]]; then
+            echo "- Route maps are already published for $sha." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - name: Download and verify the published snapshot
+        if: steps.source.outputs.sha != ''
+        env:
+          SOURCE: ${{ steps.source.outputs.sha }}
+        run: |
+          curl -fsSL --retry 3 --max-time 300 "https://codeload.github.com/$GITHUB_REPOSITORY/tar.gz/$SOURCE" -o "$RUNNER_TEMP/route-map-source.tar.gz"
+          mkdir "$RUNNER_TEMP/route-map-source"
+          tar -xzf "$RUNNER_TEMP/route-map-source.tar.gz" --strip-components=1 -C "$RUNNER_TEMP/route-map-source" --wildcards '*/data/*'
+          curl -fsSL --retry 3 --max-time 20 https://innerburg-works.github.io/bus-timetable-navi-data/data/manifest.json -o "$RUNNER_TEMP/live-manifest.json"
+          cmp "$RUNNER_TEMP/live-manifest.json" "$RUNNER_TEMP/route-map-source/data/manifest.json"
+      - name: Rebuild the catalog and verify all sitemap URLs
+        if: steps.source.outputs.sha != ''
+        run: |
+          node scripts/route-maps/build.js "$RUNNER_TEMP/route-map-source" "$RUNNER_TEMP/new-route-maps"
+          python3 scripts/route-maps/verify.py "$RUNNER_TEMP/new-route-maps"
+      - name: Publish the verified files and switch the release pointer
+        if: steps.source.outputs.sha != ''
+        env:
+          SOURCE: ${{ steps.source.outputs.sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/route-maps/publish.sh "$RUNNER_TEMP/new-route-maps"
+      - name: Check the live sitemap and route URLs
+        if: steps.source.outputs.sha != ''
+        env:
+          SOURCE: ${{ steps.source.outputs.sha }}
+        run: python3 scripts/route-maps/verify_live.py "$RUNNER_TEMP/new-route-maps" "$SOURCE"
