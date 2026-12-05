@@ -1,0 +1,281 @@
+{
+  "source": "2026-12-04T05:40:25+09:00",
+  "date": "20261205",
+  "languages": [
+    "ja",
+    "en",
+    "zh",
+    "zh-Hant",
+    "zh-Hant-HK",
+    "ko"
+  ],
+  "pairs": 300866,
+  "sequencePairs": 102622,
+  "urls": 1805196,
+  "regions": [
+    {
+      "pref": "1",
+      "pairs": 949,
+      "sequencePairs": 30,
+      "parts": 1
+    },
+    {
+      "pref": "2",
+      "pairs": 19553,
+      "sequencePairs": 9550,
+      "parts": 4
+    },
+    {
+      "pref": "3",
+      "pairs": 3117,
+      "sequencePairs": 394,
+      "parts": 1
+    },
+    {
+      "pref": "4",
+      "pairs": 6764,
+      "sequencePairs": 6372,
+      "parts": 2
+    },
+    {
+      "pref": "5",
+      "pairs": 2126,
+      "sequencePairs": 585,
+      "parts": 1
+    },
+    {
+      "pref": "6",
+      "pairs": 11263,
+      "sequencePairs": 4722,
+      "parts": 3
+    },
+    {
+      "pref": "7",
+      "pairs": 3628,
+      "sequencePairs": 983,
+      "parts": 1
+    },
+    {
+      "pref": "8",
+      "pairs": 2185,
+      "sequencePairs": 298,
+      "parts": 1
+    },
+    {
+      "pref": "9",
+      "pairs": 3568,
+      "sequencePairs": 187,
+      "parts": 1
+    },
+    {
+      "pref": "10",
+      "pairs": 3083,
+      "sequencePairs": 1185,
+      "parts": 1
+    },
+    {
+      "pref": "11",
+      "pairs": 1954,
+      "sequencePairs": 118,
+      "parts": 1
+    },
+    {
+      "pref": "12",
+      "pairs": 3043,
+      "sequencePairs": 823,
+      "parts": 1
+    },
+    {
+      "pref": "13",
+      "pairs": 10250,
+      "sequencePairs": 7011,
+      "parts": 3
+    },
+    {
+      "pref": "14",
+      "pairs": 504,
+      "sequencePairs": 0,
+      "parts": 1
+    },
+    {
+      "pref": "15",
+      "pairs": 3114,
+      "sequencePairs": 106,
+      "parts": 1
+    },
+    {
+      "pref": "16",
+      "pairs": 13886,
+      "sequencePairs": 6036,
+      "parts": 3
+    },
+    {
+      "pref": "17",
+      "pairs": 1626,
+      "sequencePairs": 0,
+      "parts": 1
+    },
+    {
+      "pref": "18",
+      "pairs": 2700,
+      "sequencePairs": 2700,
+      "parts": 1
+    },
+    {
+      "pref": "19",
+      "pairs": 1170,
+      "sequencePairs": 0,
+      "parts": 1
+    },
+    {
+      "pref": "20",
+      "pairs": 16405,
+      "sequencePairs": 4991,
+      "parts": 4
+    },
+    {
+      "pref": "21",
+      "pairs": 18772,
+      "sequencePairs": 5902,
+      "parts": 4
+    },
+    {
+      "pref": "22",
+      "pairs": 2264,
+      "sequencePairs": 891,
+      "parts": 1
+    },
+    {
+      "pref": "23",
+      "pairs": 16900,
+      "sequencePairs": 5831,
+      "parts": 4
+    },
+    {
+      "pref": "24",
+      "pairs": 21919,
+      "sequencePairs": 3782,
+      "parts": 5
+    },
+    {
+      "pref": "25",
+      "pairs": 4990,
+      "sequencePairs": 407,
+      "parts": 1
+    },
+    {
+      "pref": "27",
+      "pairs": 23,
+      "sequencePairs": 3,
+      "parts": 1
+    },
+    {
+      "pref": "28",
+      "pairs": 9816,
+      "sequencePairs": 1165,
+      "parts": 2
+    },
+    {
+      "pref": "29",
+      "pairs": 355,
+      "sequencePairs": 53,
+      "parts": 1
+    },
+    {
+      "pref": "30",
+      "pairs": 5736,
+      "sequencePairs": 2554,
+      "parts": 2
+    },
+    {
+      "pref": "31",
+      "pairs": 1241,
+      "sequencePairs": 1241,
+      "parts": 1
+    },
+    {
+      "pref": "32",
+      "pairs": 107,
+      "sequencePairs": 0,
+      "parts": 1
+    },
+    {
+      "pref": "33",
+      "pairs": 5070,
+      "sequencePairs": 2209,
+      "parts": 2
+    },
+    {
+      "pref": "34",
+      "pairs": 9636,
+      "sequencePairs": 9636,
+      "parts": 2
+    },
+    {
+      "pref": "36",
+      "pairs": 11575,
+      "sequencePairs": 4526,
+      "parts": 3
+    },
+    {
+      "pref": "37",
+      "pairs": 2941,
+      "sequencePairs": 1584,
+      "parts": 1
+    },
+    {
+      "pref": "39",
+      "pairs": 20281,
+      "sequencePairs": 6293,
+      "parts": 5
+    },
+    {
+      "pref": "40",
+      "pairs": 8279,
+      "sequencePairs": 1108,
+      "parts": 2
+    },
+    {
+      "pref": "41",
+      "pairs": 230,
+      "sequencePairs": 0,
+      "parts": 1
+    },
+    {
+      "pref": "42",
+      "pairs": 7091,
+      "sequencePairs": 4142,
+      "parts": 2
+    },
+    {
+      "pref": "43",
+      "pairs": 32341,
+      "sequencePairs": 0,
+      "parts": 7
+    },
+    {
+      "pref": "44",
+      "pairs": 4338,
+      "sequencePairs": 3211,
+      "parts": 1
+    },
+    {
+      "pref": "45",
+      "pairs": 0,
+      "sequencePairs": 0,
+      "parts": 0
+    },
+    {
+      "pref": "46",
+      "pairs": 5801,
+      "sequencePairs": 1767,
+      "parts": 2
+    },
+    {
+      "pref": "47",
+      "pairs": 272,
+      "sequencePairs": 226,
+      "parts": 1
+    }
+  ]
+}
