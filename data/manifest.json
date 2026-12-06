@@ -71,8 +71,8 @@
           "name": "根室交通株式会社",
           "pole_count": 309,
           "rt": false,
-          "valid_from": "20260526",
-          "valid_to": "20270525",
+          "valid_from": "20261204",
+          "valid_to": "20271203",
           "license": "CC0 1.0"
         },
         {
@@ -1558,8 +1558,8 @@
           "name": "東京都交通局（都営バス）",
           "pole_count": 3594,
           "rt": true,
-          "valid_from": "20261204",
-          "valid_to": "20291203",
+          "valid_from": "20261206",
+          "valid_to": "20291205",
           "license": "CC BY 4.0"
         },
         {
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270508",
+          "valid_to": "20270510",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -2578,8 +2578,6 @@
           "name": "長電バス株式会社（長電バス急行）",
           "pole_count": 121,
           "rt": false,
-          "valid_from": "20260407",
-          "valid_to": "20261204",
           "license": "CC BY 4.0"
         },
         {
@@ -3534,7 +3532,7 @@
           "pole_count": 921,
           "rt": false,
           "valid_from": "20261007",
-          "valid_to": "20270306",
+          "valid_to": "20270308",
           "license": "CC BY 4.0"
         },
         {
@@ -3543,7 +3541,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270306",
+          "valid_to": "20270308",
           "license": "CC BY 4.0"
         },
         {
@@ -3552,7 +3550,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270306",
+          "valid_to": "20270308",
           "license": "CC BY 4.0"
         },
         {
@@ -3561,7 +3559,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270306",
+          "valid_to": "20270308",
           "license": "CC BY 4.0"
         },
         {
@@ -3579,7 +3577,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261017",
-          "valid_to": "20270306",
+          "valid_to": "20270317",
           "license": "CC BY 4.0"
         },
         {
@@ -3597,7 +3595,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270306",
+          "valid_to": "20270308",
           "license": "CC BY 4.0"
         },
         {
@@ -3606,7 +3604,7 @@
           "pole_count": 365,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270306",
+          "valid_to": "20270308",
           "license": "CC BY 4.0"
         },
         {
@@ -3633,7 +3631,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270306",
+          "valid_to": "20270308",
           "license": "CC BY 4.0"
         },
         {
@@ -4891,7 +4889,7 @@
           "pole_count": 1318,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270307",
+          "valid_to": "20270309",
           "area": "福山・尾道・府中",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・中国バス（CC0）",
@@ -4939,7 +4937,7 @@
           "pole_count": 665,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270307",
+          "valid_to": "20270309",
           "area": "福山・笠岡・井原",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・井笠バスカンパニー（CC0）",
@@ -4963,7 +4961,7 @@
           "pole_count": 544,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270307",
+          "valid_to": "20270309",
           "area": "広島県福山市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・鞆鉄道（CC0）",
@@ -6286,7 +6284,7 @@
           "pole_count": 4621,
           "rt": true,
           "valid_from": "20261204",
-          "valid_to": "20270307",
+          "valid_to": "20270309",
           "license": "CC BY 4.0"
         },
         {
@@ -6304,7 +6302,7 @@
           "pole_count": 561,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270307",
+          "valid_to": "20270309",
           "license": "CC BY 4.0"
         },
         {
@@ -6313,7 +6311,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270307",
+          "valid_to": "20270309",
           "license": "CC BY 4.0"
         },
         {
@@ -6610,7 +6608,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-04T05:40:25+09:00",
+  "generated_at": "2026-12-06T19:05:13+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
