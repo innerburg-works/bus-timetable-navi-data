@@ -15,10 +15,11 @@ def read_json(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def pole_ids(index_path: Path) -> set[str]:
+def pole_ids(index_path: Path, *, exclude_expired: bool = False) -> set[str]:
     if not index_path.is_file():
         return set()
-    return {entry["pole_id"] for entry in read_json(index_path)["poles"]}
+    return {entry["pole_id"] for entry in read_json(index_path)["poles"]
+            if not (exclude_expired and entry.get("feed_expired"))}
 
 
 def matches_featured(pattern: dict, featured: dict) -> bool:
@@ -52,8 +53,12 @@ def reconcile_spots(data: dict, removed_poles: set[str]) -> tuple[int, int]:
     removed_featured = 0
     for spot in data["spots"]:
         if removed_patterns:
+            current_alights = spot["alights"]
             spot["alights"] = [[new_indices[alight[0]], *alight[1:]]
-                               for alight in spot["alights"] if alight[0] not in removed_patterns]
+                               for alight in current_alights if alight[0] not in removed_patterns]
+            if len(spot["alights"]) != len(current_alights):
+                nearest = min(spot["alights"], key=lambda alight: alight[3], default=None)
+                spot["nearest_stop"], spot["nearest_walk"] = (nearest[2], nearest[3]) if nearest else ("", 0)
         features = spot.get("featured", [])
         kept = []
         for feature in features:
@@ -180,7 +185,7 @@ def main() -> None:
     args = parser.parse_args()
 
     for path in sorted((args.published_data_dir / "spots").glob("pref_*.json")):
-        removed = pole_ids(args.published_data_dir / "index" / path.name) - pole_ids(args.new_index_dir / path.name)
+        removed = pole_ids(args.published_data_dir / "index" / path.name) - pole_ids(args.new_index_dir / path.name, exclude_expired=True)
         if not removed:
             continue
         data = read_json(path)

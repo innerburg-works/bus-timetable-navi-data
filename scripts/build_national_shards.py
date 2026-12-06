@@ -247,6 +247,8 @@ def write_pref_shards(pref_code: int, poles: List[Dict], out_data_dir: Path) -> 
             "rc": len(routes),
             "sub": sub_label,
         }
+        if p.get("feed_expired"):
+            index_entry["feed_expired"] = True
         route_ids = sorted({str(r["gtfs_route_id"]) for r in routes if r.get("gtfs_route_id")})
         if route_ids:
             index_entry["rids"] = route_ids

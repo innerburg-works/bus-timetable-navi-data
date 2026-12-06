@@ -638,6 +638,44 @@ def write_pref_shards_z(pref_code: int, poles: List[Dict], out_dir: Path) -> Opt
     }
 
 
+# Keep known public boarding points discoverable during a verified seasonal feed gap.
+CATALOG_OFFICIAL_NOTICE = {
+    ("nagadenbus", "nagadenbus-exp"): (
+        20, "nat_p20_204_", "https://www.nagadenbus.co.jp/news/2026/10/2026-2027.php",
+    ),
+}
+
+
+def expired_catalog_notice(published, staging, prefix, ref, official_url):
+    if any(pid.startswith(prefix) for pid in staging):
+        return {}
+    previous = {pid: pole for pid, pole in published.items() if pid.startswith(prefix)}
+    if not previous:
+        return {}
+    expiry_dates = [
+        str(pole.get("feed_valid_to") or poles_calendar_range([pole])[1])
+        for pole in previous.values()
+    ]
+    if any(not re.fullmatch(r"\d{8}", day) or day >= ref for day in expiry_dates):
+        return {}
+    if any(pole.get("feed_license") != "CC BY 4.0" for pole in previous.values()):
+        return {}
+    last_day = max(expiry_dates)
+    for pole in previous.values():
+        pole.update(feed_expired=True, feed_valid_to=last_day, timetable_url=official_url)
+        pole.pop("onward", None)
+        pole.pop("onward_z", None)
+        pole.pop("svc_cal", None)
+        # Preserve route identity for bookmarks and the official-information link only.
+        for i, route in enumerate(pole.get("routes", [])):
+            pole["routes"][i] = {
+                key: route[key] for key in (
+                    "route_id", "route_name", "gtfs_route_id", "destination_stop_name"
+                ) if key in route
+            } | {"timetable_url": official_url}
+    return previous
+
+
 def run_public_sync(
     staging_data_dir: Path,
     published_data_dir: Optional[Path],
@@ -874,6 +912,28 @@ def run_public_sync(
                 "poles": 0, "error": conv_err or err,
             })
             print(f"[FAIL] pref_{pref:02d} {feed['label']}: 取得失敗・前回版なし ({conv_err or err})")
+
+    if published_data_dir and catalog_items_list:
+        catalog_keys = {(item["organization_id"], item["feed_id"]) for item in catalog_items_list}
+        for key, (pref, prefix, url) in CATALOG_OFFICIAL_NOTICE.items():
+            if key in catalog_keys:
+                continue
+            ensure_pref_loaded(pref)
+            notices = expired_catalog_notice(
+                load_pref_poles_plain(published_data_dir, pref), poles_by_pref[pref], prefix, ref, url,
+            )
+            if notices:
+                poles_by_pref[pref].update(notices)
+                prefixes = (prefix, "r_" + prefix.removeprefix("nat_"))
+                routes_by_pref[pref] = [
+                    route for route in routes_by_pref[pref] if not route["id"].startswith(prefixes)
+                ]
+                touched_prefs.add(pref)
+                report["feeds"].append({
+                    "id": "/".join(key), "pref": pref, "status": "official_notice_only",
+                    "poles": len(notices), "routes": 0, "url": url,
+                })
+                print(f"[NOTICE-ONLY] pref_{pref:02d} {key[1]}: {len(notices)} poles, official timetable only")
 
     # 3. 変更のあった都道府県シャードを書き出し（0件になった県は公開インデックスから除外）
     manifest_path = staging_data_dir / "manifest.json"
