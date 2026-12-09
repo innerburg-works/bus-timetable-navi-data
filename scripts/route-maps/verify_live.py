@@ -41,12 +41,12 @@ def verify_part(url, root, source):
 
 def verify(root, source):
     index = BASE + 'sitemap-route-maps.xml'
-    for attempt in range(15):
+    for attempt in range(60):
         with urlopen(index, timeout=15) as response:
             if response.headers.get('X-Bus-Route-Map-Revision') == source:
                 parts = [x.text for x in ElementTree.parse(response).getroot().iter(NS + 'loc')]
                 break
-        if attempt < 14:
+        if attempt < 59:
             sleep(10)
     else:
         raise RuntimeError(f'The production sitemap did not switch to {source}')
