@@ -1,6 +1,6 @@
 {
-  "source": "2026-12-07T10:57:32+09:00",
-  "date": "20261207",
+  "source": "2026-12-09T13:48:29+09:00",
+  "date": "20261209",
   "languages": [
     "ja",
     "en",
@@ -9,9 +9,9 @@
     "zh-Hant-HK",
     "ko"
   ],
-  "pairs": 300866,
-  "sequencePairs": 102622,
-  "urls": 1805196,
+  "pairs": 303195,
+  "sequencePairs": 102630,
+  "urls": 1819170,
   "regions": [
     {
       "pref": "1",
@@ -27,8 +27,8 @@
     },
     {
       "pref": "3",
-      "pairs": 3117,
-      "sequencePairs": 394,
+      "pairs": 3079,
+      "sequencePairs": 402,
       "parts": 1
     },
     {
@@ -87,13 +87,13 @@
     },
     {
       "pref": "13",
-      "pairs": 10250,
+      "pairs": 10262,
       "sequencePairs": 7011,
       "parts": 3
     },
     {
       "pref": "14",
-      "pairs": 504,
+      "pairs": 507,
       "sequencePairs": 0,
       "parts": 1
     },
@@ -129,7 +129,7 @@
     },
     {
       "pref": "20",
-      "pairs": 16405,
+      "pairs": 18799,
       "sequencePairs": 4991,
       "parts": 4
     },
@@ -231,7 +231,7 @@
     },
     {
       "pref": "40",
-      "pairs": 8279,
+      "pairs": 8237,
       "sequencePairs": 1108,
       "parts": 2
     },
