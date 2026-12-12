@@ -55,5 +55,64 @@
     "operator_name": "長電バス株式会社（長電バス急行）",
     "date": "2026-12-05",
     "notice_url": "https://www.nagadenbus.co.jp/news/2026/10/2026-2027.php"
+  },
+  {
+    "kind": "service_dates",
+    "pref": 13,
+    "operator_short": "都営",
+    "pole_id": "0945-01",
+    "alert": {
+      "date": "2026-12-14",
+      "kind": "changed",
+      "relocated": true,
+      "notice_url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026112712926_h.html"
+    }
+  },
+  {
+    "kind": "service_dates",
+    "pref": 13,
+    "operator_short": "都営",
+    "pole_id": "1258-03",
+    "route_code": "学02",
+    "days": ["2026-12-22"],
+    "window": ["07:44", "17:00"],
+    "alert": {
+      "date": "2026-12-22",
+      "kind": "changed",
+      "notice_url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026120812942_h.html"
+    }
+  },
+  {
+    "kind": "service_dates",
+    "pref": 13,
+    "operator_short": "都営",
+    "pole_id": "2481-02",
+    "route_code": "RH01",
+    "days": ["2026-12-24", "2026-12-25"],
+    "window": ["16:14", "29:59"],
+    "alert": {
+      "date": "2026-12-24",
+      "end_date": "2026-12-25",
+      "kind": "changed",
+      "notice_url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026121012928_h.html"
+    }
+  },
+  {
+    "kind": "service_dates",
+    "pref": 13,
+    "operator_short": "都営",
+    "route_code": "市01",
+    "gtfs_route_id": "003",
+    "days": ["2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02", "2027-01-03"],
+    "weekday_reference": {
+      "date": "2026-12-28",
+      "days": ["2026-12-29", "2026-12-30"]
+    },
+    "alert": {
+      "date": "2026-12-29",
+      "end_date": "2027-01-03",
+      "kind": "changed",
+      "notice_url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026121012943_h.html"
+    }
   }
 ]

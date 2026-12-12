@@ -84,11 +84,11 @@ def remove_departures(pole: dict, route: dict, day: str, weekday: int, window: l
         # A service ID can be shared by several routes at this pole.
         # Give this route its own calendar before removing the date.
         base_sid = f"patch:{day}:{route['route_id']}:{sid}"
-        calendars[base_sid] = {**source, "r": sorted({*source.get("r", []), day}), "source_sid": sid}
+        calendars[base_sid] = {**source, "r": sorted({*source.get("r", []), day}), "source_sid": source.get("source_sid", sid)}
         services[base_sid] = services.pop(sid)
         if kept:
             keep_sid = base_sid + ":remaining"
-            calendars[keep_sid] = {"d": "0000000", "a": [day], "source_sid": sid}
+            calendars[keep_sid] = {"d": "0000000", "a": [day], "source_sid": source.get("source_sid", sid)}
             services[keep_sid] = kept
         count += len(times) - len(kept)
     return count
@@ -136,6 +136,66 @@ def apply_service_alert(data_dir: Path, patch: dict) -> None:
     print(f"[PATCH] {pref} {alert_day}: {matched} route entries, {removed} departures removed")
 
 
+def apply_service_dates(data_dir: Path, patch: dict) -> None:
+    """Apply official changes to one route code or a specified boarding pole."""
+    pref = f"pref_{patch['pref']:02d}"
+    index = json.loads((data_dir / "index" / f"{pref}.json").read_text(encoding="utf-8"))
+    pole_id = patch.get("pole_id")
+    gtfs_id = patch.get("gtfs_route_id")
+    buckets = {entry["b"] for entry in index["poles"]
+               if entry.get("op_short") == patch["operator_short"]
+               and (pole_id is None or entry["pole_id"] == pole_id)
+               and (gtfs_id is None or gtfs_id in entry.get("rids", []))}
+    matched = 0
+    for bucket in sorted(buckets):
+        path = data_dir / "timetables" / pref / f"{bucket}.json"
+        shard = json.loads(path.read_text(encoding="utf-8"))
+        changed = False
+        for pole in shard.values():
+            if pole.get("operator_short") != patch["operator_short"] or (pole_id and pole["pole_id"] != pole_id):
+                continue
+            for route in pole["routes"]:
+                if patch.get("route_code") and normalize("NFKC", route["route_name"]).strip() != patch["route_code"]:
+                    continue
+                matched += 1
+                alert = patch["alert"]
+                changed |= route.get("service_alert") != alert
+                route["service_alert"] = alert
+                reference = patch.get("weekday_reference")
+                for iso in patch.get("days", []):
+                    target = date.fromisoformat(iso)
+                    ymd = target.strftime("%Y%m%d")
+                    services = route.get("svc_times")
+                    if not services:
+                        continue
+                    if reference and iso in reference["days"]:
+                        ref = date.fromisoformat(reference["date"])
+                        ref_ymd = ref.strftime("%Y%m%d")
+                        calendar = pole["svc_cal"]
+                        expected = {sid: times for sid, times in services.items()
+                                    if service_runs(calendar[sid], ref_ymd, ref.weekday())}
+                        if not expected:
+                            continue
+                        active = {time for sid, times in services.items()
+                                  if service_runs(calendar[sid], ymd, target.weekday()) for time in times}
+                        if active == {time for times in expected.values() for time in times}:
+                            continue
+                        remove_departures(pole, route, ymd, target.weekday(), None)
+                        for sid, times in expected.items():
+                            override = f"patch:{ymd}:{route['route_id']}:{sid}:reference"
+                            calendar[override] = {"d": "0000000", "a": [ymd],
+                                                  "source_sid": calendar[sid].get("source_sid", sid)}
+                            services[override] = times
+                        changed = True
+                    else:
+                        changed |= bool(remove_departures(pole, route, ymd, target.weekday(), patch.get("window")))
+        if changed:
+            write_shard(path, shard)
+    if not matched:
+        raise ValueError(f"No routes match the service date patch: {pref}/{pole_id or patch.get('route_code')}")
+    print(f"[PATCH] {pref}/{pole_id or patch.get('route_code')}: {matched} route entries")
+
+
 def apply_successor_link(data_dir: Path, patch: dict) -> None:
     folder = data_dir / "timetables" / f"pref_{patch['pref']:02d}"
     matched = 0
@@ -171,6 +231,8 @@ def main() -> None:
         kind = patch.get("kind", "first_departure")
         if kind == "service_alert":
             apply_service_alert(args.data_dir, patch)
+        elif kind == "service_dates":
+            apply_service_dates(args.data_dir, patch)
         elif kind == "successor_link":
             apply_successor_link(args.data_dir, patch)
         elif kind == "first_departure":
