@@ -32,8 +32,8 @@
           "name": "旭川電気軌道",
           "pole_count": 754,
           "rt": false,
-          "valid_from": "20261129",
-          "valid_to": "20281128",
+          "valid_from": "20261226",
+          "valid_to": "20281225",
           "area": "旭川電気軌道",
           "license": "CC BY 4.0",
           "attribution": "旭川電気軌道・HODaP配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -120,7 +120,7 @@
     {
       "pref": 2,
       "name": "青森県",
-      "pole_count": 6148,
+      "pole_count": 6151,
       "index_url": "data/index/pref_02.json",
       "timetable_base": "data/timetables/pref_02",
       "bounds": {
@@ -163,10 +163,10 @@
         {
           "id": "八戸市交通部（八戸市営バス）",
           "name": "八戸市交通部（八戸市営バス）",
-          "pole_count": 680,
+          "pole_count": 679,
           "rt": false,
-          "valid_from": "20260612",
-          "valid_to": "20270331",
+          "valid_from": "20261212",
+          "valid_to": "20261230",
           "license": "CC BY 4.0"
         },
         {
@@ -272,20 +272,20 @@
           "license": "CC BY 4.0"
         },
         {
+          "id": "つがる市（つがる市地域内交通）",
+          "name": "つがる市（つがる市地域内交通）",
+          "pole_count": 120,
+          "rt": false,
+          "valid_from": "20261211",
+          "valid_to": "20280331",
+          "license": "CC BY 4.0"
+        },
+        {
           "id": "中泊町（中泊町コミュニティバス）",
           "name": "中泊町（中泊町コミュニティバス）",
           "pole_count": 117,
           "rt": false,
           "valid_from": "20260108",
-          "valid_to": "20261231",
-          "license": "CC BY 4.0"
-        },
-        {
-          "id": "つがる市（つがる市地域内交通）",
-          "name": "つがる市（つがる市地域内交通）",
-          "pole_count": 116,
-          "rt": false,
-          "valid_from": "20251025",
           "valid_to": "20261231",
           "license": "CC BY 4.0"
         },
@@ -1558,8 +1558,8 @@
           "name": "東京都交通局（都営バス）",
           "pole_count": 3594,
           "rt": true,
-          "valid_from": "20261210",
-          "valid_to": "20291209",
+          "valid_from": "20261213",
+          "valid_to": "20291212",
           "license": "CC BY 4.0"
         },
         {
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270514",
+          "valid_to": "20270517",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -3527,7 +3527,7 @@
     {
       "pref": 24,
       "name": "三重県",
-      "pole_count": 8175,
+      "pole_count": 8181,
       "index_url": "data/index/pref_24.json",
       "timetable_base": "data/timetables/pref_24",
       "bounds": {
@@ -3543,7 +3543,7 @@
           "pole_count": 921,
           "rt": false,
           "valid_from": "20261007",
-          "valid_to": "20270312",
+          "valid_to": "20270315",
           "license": "CC BY 4.0"
         },
         {
@@ -3552,7 +3552,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270312",
+          "valid_to": "20270315",
           "license": "CC BY 4.0"
         },
         {
@@ -3561,7 +3561,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270312",
+          "valid_to": "20270315",
           "license": "CC BY 4.0"
         },
         {
@@ -3570,7 +3570,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270312",
+          "valid_to": "20270315",
           "license": "CC BY 4.0"
         },
         {
@@ -3592,6 +3592,15 @@
           "license": "CC BY 4.0"
         },
         {
+          "id": "三重交通（志摩営業所）",
+          "name": "三重交通（志摩営業所）",
+          "pole_count": 371,
+          "rt": false,
+          "valid_from": "20261001",
+          "valid_to": "20270317",
+          "license": "CC BY 4.0"
+        },
+        {
           "id": "津市（津市コミュニティバス）",
           "name": "津市（津市コミュニティバス）",
           "pole_count": 371,
@@ -3606,16 +3615,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270312",
-          "license": "CC BY 4.0"
-        },
-        {
-          "id": "三重交通（志摩営業所）",
-          "name": "三重交通（志摩営業所）",
-          "pole_count": 365,
-          "rt": false,
-          "valid_from": "20261001",
-          "valid_to": "20270312",
+          "valid_to": "20270315",
           "license": "CC BY 4.0"
         },
         {
@@ -3642,7 +3642,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270312",
+          "valid_to": "20270315",
           "license": "CC BY 4.0"
         },
         {
@@ -4508,7 +4508,7 @@
     {
       "pref": 31,
       "name": "鳥取県",
-      "pole_count": 4311,
+      "pole_count": 4312,
       "index_url": "data/index/pref_31.json",
       "timetable_base": "data/timetables/pref_31",
       "bounds": {
@@ -4549,8 +4549,8 @@
           "name": "琴浦町営バス（ことうらバス）",
           "pole_count": 292,
           "rt": false,
-          "valid_from": "20260901",
-          "valid_to": "20270228",
+          "valid_from": "20261208",
+          "valid_to": "20270607",
           "area": "鳥取県琴浦町",
           "license": "CC BY 2.1 JP",
           "attribution": "鳥取県「鳥取県バス情報」・琴浦町（CC BY 2.1 日本）",
@@ -4573,8 +4573,8 @@
           "name": "日南町巡回バス（たったもバス）",
           "pole_count": 253,
           "rt": false,
-          "valid_from": "20260901",
-          "valid_to": "20270228",
+          "valid_from": "20261208",
+          "valid_to": "20270607",
           "area": "鳥取県日南町",
           "license": "CC BY 2.1 JP",
           "attribution": "鳥取県「鳥取県バス情報」・日南町（CC BY 2.1 日本）",
@@ -4607,10 +4607,10 @@
         {
           "id": "ext_tottori_yazu",
           "name": "八頭町営バス（やずバス）",
-          "pole_count": 163,
+          "pole_count": 164,
           "rt": false,
-          "valid_from": "20260901",
-          "valid_to": "20270228",
+          "valid_from": "20261208",
+          "valid_to": "20270607",
           "area": "鳥取県八頭町",
           "license": "CC BY 2.1 JP",
           "attribution": "鳥取県「鳥取県バス情報」・八頭町（CC BY 2.1 日本）",
@@ -4669,8 +4669,8 @@
           "name": "岩美町営バス",
           "pole_count": 53,
           "rt": false,
-          "valid_from": "20261001",
-          "valid_to": "20270331",
+          "valid_from": "20261208",
+          "valid_to": "20270607",
           "area": "鳥取県岩美町",
           "license": "CC BY 2.1 JP",
           "attribution": "鳥取県「鳥取県バス情報」・岩美町（CC BY 2.1 日本）",
@@ -4847,7 +4847,7 @@
     {
       "pref": 34,
       "name": "広島県",
-      "pole_count": 12708,
+      "pole_count": 12700,
       "index_url": "data/index/pref_34.json",
       "timetable_base": "data/timetables/pref_34",
       "bounds": {
@@ -4862,8 +4862,8 @@
           "name": "広島電鉄（広電バス）",
           "pole_count": 2387,
           "rt": true,
-          "valid_from": "20261027",
-          "valid_to": "20270427",
+          "valid_from": "20261211",
+          "valid_to": "20270611",
           "area": "広島市・周辺（広電バス）",
           "area_en": "Hiroshima (Hiroden Bus)",
           "license": "CC0 1.0",
@@ -4900,7 +4900,7 @@
           "pole_count": 1318,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270313",
+          "valid_to": "20270316",
           "area": "福山・尾道・府中",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・中国バス（CC0）",
@@ -4933,10 +4933,10 @@
         {
           "id": "ext_hiroshima_kure",
           "name": "呉市生活バス",
-          "pole_count": 713,
+          "pole_count": 705,
           "rt": true,
-          "valid_from": "20261025",
-          "valid_to": "20270425",
+          "valid_from": "20261211",
+          "valid_to": "20270611",
           "area": "広島県呉市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・呉市生活バス（CC0）",
@@ -4948,7 +4948,7 @@
           "pole_count": 665,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270313",
+          "valid_to": "20270316",
           "area": "福山・笠岡・井原",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・井笠バスカンパニー（CC0）",
@@ -4972,7 +4972,7 @@
           "pole_count": 544,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270313",
+          "valid_to": "20270316",
           "area": "広島県福山市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・鞆鉄道（CC0）",
@@ -4995,8 +4995,8 @@
           "name": "廿日市市自主運行バス",
           "pole_count": 325,
           "rt": true,
-          "valid_from": "20261025",
-          "valid_to": "20270425",
+          "valid_from": "20261211",
+          "valid_to": "20270611",
           "area": "広島県廿日市市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・廿日市市（CC0）",
@@ -6174,7 +6174,7 @@
     {
       "pref": 41,
       "name": "佐賀県",
-      "pole_count": 2781,
+      "pole_count": 2786,
       "index_url": "data/index/pref_41.json",
       "timetable_base": "data/timetables/pref_41",
       "bounds": {
@@ -6187,10 +6187,10 @@
         {
           "id": "saga_showa",
           "name": "昭和自動車（昭和バス）",
-          "pole_count": 1231,
+          "pole_count": 1236,
           "rt": false,
-          "valid_from": "20261114",
-          "valid_to": "20270930",
+          "valid_from": "20261211",
+          "valid_to": "20271210",
           "area": "佐賀県・福岡県の一部",
           "license": "CC BY 4.0",
           "attribution": "佐賀県・昭和自動車（昭和バス）のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -6201,7 +6201,7 @@
           "name": "佐賀市交通局（佐賀市営バス）",
           "pole_count": 699,
           "rt": false,
-          "valid_from": "20261114",
+          "valid_from": "20261211",
           "valid_to": "20271113",
           "area": "佐賀県・福岡県の一部",
           "license": "CC BY 4.0",
@@ -6213,7 +6213,7 @@
           "name": "祐徳自動車",
           "pole_count": 623,
           "rt": false,
-          "valid_from": "20261114",
+          "valid_from": "20261211",
           "valid_to": "20270930",
           "area": "佐賀県・福岡県の一部",
           "license": "CC BY 4.0",
@@ -6234,7 +6234,7 @@
           "name": "佐賀市（コミュニティバス）",
           "pole_count": 80,
           "rt": false,
-          "valid_from": "20261114",
+          "valid_from": "20261211",
           "valid_to": "20270831",
           "area": "佐賀県・福岡県の一部",
           "license": "CC BY 4.0",
@@ -6295,7 +6295,7 @@
           "pole_count": 4621,
           "rt": true,
           "valid_from": "20261204",
-          "valid_to": "20270313",
+          "valid_to": "20270316",
           "license": "CC BY 4.0"
         },
         {
@@ -6304,7 +6304,7 @@
           "pole_count": 628,
           "rt": true,
           "valid_from": "20261201",
-          "valid_to": "20270111",
+          "valid_to": "20270415",
           "license": "CC BY 4.0"
         },
         {
@@ -6313,7 +6313,7 @@
           "pole_count": 561,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270313",
+          "valid_to": "20270316",
           "license": "CC BY 4.0"
         },
         {
@@ -6322,7 +6322,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270313",
+          "valid_to": "20270316",
           "license": "CC BY 4.0"
         },
         {
@@ -6619,7 +6619,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-10T17:55:08+09:00",
+  "generated_at": "2026-12-13T17:35:04+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
