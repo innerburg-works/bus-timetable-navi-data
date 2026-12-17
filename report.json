@@ -1,6 +1,6 @@
 {
-  "source": "2026-12-17T10:30:29+09:00",
-  "date": "20261217",
+  "source": "2026-12-18T08:37:11+09:00",
+  "date": "20261218",
   "languages": [
     "ja",
     "en",
@@ -9,9 +9,9 @@
     "zh-Hant-HK",
     "ko"
   ],
-  "pairs": 304780,
+  "pairs": 305609,
   "sequencePairs": 102848,
-  "urls": 1828680,
+  "urls": 1833654,
   "regions": [
     {
       "pref": "1",
@@ -159,9 +159,9 @@
     },
     {
       "pref": "25",
-      "pairs": 4990,
+      "pairs": 5819,
       "sequencePairs": 407,
-      "parts": 1
+      "parts": 2
     },
     {
       "pref": "27",
