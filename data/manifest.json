@@ -4,7 +4,7 @@
     {
       "pref": 1,
       "name": "北海道",
-      "pole_count": 3911,
+      "pole_count": 3913,
       "index_url": "data/index/pref_01.json",
       "timetable_base": "data/timetables/pref_01",
       "bounds": {
@@ -30,10 +30,10 @@
         {
           "id": "asahikawa_denki",
           "name": "旭川電気軌道",
-          "pole_count": 752,
+          "pole_count": 754,
           "rt": false,
-          "valid_from": "20261231",
-          "valid_to": "20281230",
+          "valid_from": "20270103",
+          "valid_to": "20290102",
           "area": "旭川電気軌道",
           "license": "CC BY 4.0",
           "attribution": "旭川電気軌道・HODaP配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -1438,7 +1438,7 @@
     {
       "pref": 12,
       "name": "千葉県",
-      "pole_count": 1900,
+      "pole_count": 1848,
       "index_url": "data/index/pref_12.json",
       "timetable_base": "data/timetables/pref_12",
       "bounds": {
@@ -1476,15 +1476,6 @@
           "license": "CC BY 4.0"
         },
         {
-          "id": "流山市（流山ぐりーんバス）",
-          "name": "流山市（流山ぐりーんバス）",
-          "pole_count": 180,
-          "rt": false,
-          "valid_from": "20251001",
-          "valid_to": "20270110",
-          "license": "CC BY 4.0"
-        },
-        {
           "id": "君津市（君津市コミュニティバス）",
           "name": "君津市（君津市コミュニティバス）",
           "pole_count": 165,
@@ -1501,6 +1492,15 @@
           "valid_from": "20261201",
           "valid_to": "20270430",
           "license": "CC0 1.0"
+        },
+        {
+          "id": "流山市（流山ぐりーんバス）",
+          "name": "流山市（流山ぐりーんバス）",
+          "pole_count": 128,
+          "rt": false,
+          "valid_from": "20260313",
+          "valid_to": "20270930",
+          "license": "CC BY 4.0"
         },
         {
           "id": "印西市（宗像路線、六合路線）",
@@ -1543,7 +1543,7 @@
     {
       "pref": 13,
       "name": "東京都",
-      "pole_count": 5603,
+      "pole_count": 5605,
       "index_url": "data/index/pref_13.json",
       "timetable_base": "data/timetables/pref_13",
       "bounds": {
@@ -1556,10 +1556,10 @@
         {
           "id": "東京都交通局（都営バス）",
           "name": "東京都交通局（都営バス）",
-          "pole_count": 3594,
+          "pole_count": 3596,
           "rt": true,
-          "valid_from": "20261220",
-          "valid_to": "20291219",
+          "valid_from": "20261222",
+          "valid_to": "20291221",
           "license": "CC BY 4.0"
         },
         {
@@ -1832,8 +1832,8 @@
           "name": "茅ヶ崎市（コミュニティバスえぼし号）",
           "pole_count": 222,
           "rt": false,
-          "valid_from": "20241001",
-          "valid_to": "20270331",
+          "valid_from": "20261201",
+          "valid_to": "20280331",
           "license": "CC BY 4.0"
         },
         {
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270524",
+          "valid_to": "20270526",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -2668,7 +2668,7 @@
           "name": "南木曽町（南木曽町地域バス）",
           "pole_count": 58,
           "rt": false,
-          "valid_from": "20260401",
+          "valid_from": "20261221",
           "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
@@ -2872,8 +2872,8 @@
           "name": "美濃加茂市（美濃加茂市コミュニティバス「あい愛バス」）",
           "pole_count": 241,
           "rt": false,
-          "valid_from": "20261001",
-          "valid_to": "20270930",
+          "valid_from": "20261221",
+          "valid_to": "20271220",
           "license": "CC BY 4.0"
         },
         {
@@ -3209,7 +3209,7 @@
     {
       "pref": 23,
       "name": "愛知県",
-      "pole_count": 9494,
+      "pole_count": 9492,
       "index_url": "data/index/pref_23.json",
       "timetable_base": "data/timetables/pref_23",
       "bounds": {
@@ -3279,10 +3279,10 @@
         {
           "id": "日進市（くるりんばす（日進市巡回バス））",
           "name": "日進市（くるりんばす（日進市巡回バス））",
-          "pole_count": 256,
+          "pole_count": 254,
           "rt": false,
-          "valid_from": "20251008",
-          "valid_to": "20270110",
+          "valid_from": "20261220",
+          "valid_to": "20280110",
           "license": "CC BY 4.0"
         },
         {
@@ -3452,8 +3452,8 @@
           "name": "知立市（知立市「ミニバス」（コミュニティバス））",
           "pole_count": 106,
           "rt": false,
-          "valid_from": "20251223",
-          "valid_to": "20261231",
+          "valid_from": "20261221",
+          "valid_to": "20271231",
           "license": "CC BY 2.1 JP"
         },
         {
@@ -3536,7 +3536,7 @@
     {
       "pref": 24,
       "name": "三重県",
-      "pole_count": 8177,
+      "pole_count": 8176,
       "index_url": "data/index/pref_24.json",
       "timetable_base": "data/timetables/pref_24",
       "bounds": {
@@ -3549,9 +3549,9 @@
         {
           "id": "三重交通（中勢営業所）",
           "name": "三重交通（中勢営業所）",
-          "pole_count": 921,
+          "pole_count": 920,
           "rt": false,
-          "valid_from": "20261007",
+          "valid_from": "20261222",
           "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
@@ -3561,7 +3561,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270322",
+          "valid_to": "20270324",
           "license": "CC BY 4.0"
         },
         {
@@ -3570,7 +3570,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270322",
+          "valid_to": "20270324",
           "license": "CC BY 4.0"
         },
         {
@@ -3579,7 +3579,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270322",
+          "valid_to": "20270324",
           "license": "CC BY 4.0"
         },
         {
@@ -3597,7 +3597,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270322",
+          "valid_to": "20270324",
           "license": "CC BY 4.0"
         },
         {
@@ -3606,7 +3606,7 @@
           "pole_count": 371,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270322",
+          "valid_to": "20270324",
           "license": "CC BY 4.0"
         },
         {
@@ -3624,7 +3624,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270322",
+          "valid_to": "20270324",
           "license": "CC BY 4.0"
         },
         {
@@ -3651,7 +3651,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270322",
+          "valid_to": "20270324",
           "license": "CC BY 4.0"
         },
         {
@@ -3803,8 +3803,8 @@
           "name": "伊勢市（伊勢市沼木地区自主運行バス「沼木バス」）",
           "pole_count": 41,
           "rt": false,
-          "valid_from": "20250819",
-          "valid_to": "20270110",
+          "valid_from": "20261220",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -3857,8 +3857,8 @@
           "name": "バスネット津（ぐるっと・つーバス）",
           "pole_count": 25,
           "rt": false,
-          "valid_from": "20250507",
-          "valid_to": "20270105",
+          "valid_from": "20261220",
+          "valid_to": "20280131",
           "license": "CC BY 4.0"
         },
         {
@@ -4394,7 +4394,7 @@
     {
       "pref": 30,
       "name": "和歌山県",
-      "pole_count": 2881,
+      "pole_count": 2883,
       "index_url": "data/index/pref_30.json",
       "timetable_base": "data/timetables/pref_30",
       "bounds": {
@@ -4407,10 +4407,10 @@
         {
           "id": "龍神自動車株式会社",
           "name": "龍神自動車株式会社",
-          "pole_count": 446,
+          "pole_count": 448,
           "rt": false,
-          "valid_from": "20260919",
-          "valid_to": "20270331",
+          "valid_from": "20261221",
+          "valid_to": "20271231",
           "license": "CC BY 4.0"
         },
         {
@@ -4999,7 +4999,7 @@
           "pole_count": 1318,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270323",
+          "valid_to": "20270325",
           "area": "福山・尾道・府中",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・中国バス（CC0）",
@@ -5047,7 +5047,7 @@
           "pole_count": 665,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270323",
+          "valid_to": "20270325",
           "area": "福山・笠岡・井原",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・井笠バスカンパニー（CC0）",
@@ -5071,7 +5071,7 @@
           "pole_count": 544,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270323",
+          "valid_to": "20270325",
           "area": "広島県福山市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・鞆鉄道（CC0）",
@@ -6394,7 +6394,7 @@
           "pole_count": 4621,
           "rt": true,
           "valid_from": "20261204",
-          "valid_to": "20270323",
+          "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
         {
@@ -6412,7 +6412,7 @@
           "pole_count": 561,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270323",
+          "valid_to": "20270401",
           "license": "CC BY 4.0"
         },
         {
@@ -6421,7 +6421,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270323",
+          "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
         {
@@ -6718,7 +6718,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-20T08:00:32+09:00",
+  "generated_at": "2026-12-22T11:08:55+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
