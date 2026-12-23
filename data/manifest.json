@@ -120,7 +120,7 @@
     {
       "pref": 2,
       "name": "青森県",
-      "pole_count": 6149,
+      "pole_count": 6151,
       "index_url": "data/index/pref_02.json",
       "timetable_base": "data/timetables/pref_02",
       "bounds": {
@@ -285,17 +285,17 @@
           "name": "中泊町（中泊町コミュニティバス）",
           "pole_count": 117,
           "rt": false,
-          "valid_from": "20260108",
-          "valid_to": "20261231",
+          "valid_from": "20261222",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
           "id": "大鰐町（大鰐町スネカラバス）",
           "name": "大鰐町（大鰐町スネカラバス）",
-          "pole_count": 105,
+          "pole_count": 107,
           "rt": false,
-          "valid_from": "20251120",
-          "valid_to": "20261231",
+          "valid_from": "20261222",
+          "valid_to": "20271231",
           "license": "CC BY 4.0"
         },
         {
@@ -898,7 +898,7 @@
           "name": "本宮市（本宮市コミュニティバス）",
           "pole_count": 106,
           "rt": false,
-          "valid_from": "20260317",
+          "valid_from": "20261125",
           "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
@@ -1558,8 +1558,8 @@
           "name": "東京都交通局（都営バス）",
           "pole_count": 3596,
           "rt": true,
-          "valid_from": "20261222",
-          "valid_to": "20291221",
+          "valid_from": "20261223",
+          "valid_to": "20291222",
           "license": "CC BY 4.0"
         },
         {
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270526",
+          "valid_to": "20270527",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -2785,7 +2785,7 @@
     {
       "pref": 21,
       "name": "岐阜県",
-      "pole_count": 7351,
+      "pole_count": 7346,
       "index_url": "data/index/pref_21.json",
       "timetable_base": "data/timetables/pref_21",
       "bounds": {
@@ -2863,7 +2863,7 @@
           "name": "東濃鉄道（東濃鉄道（東鉄バス）多治見営業所管内）",
           "pole_count": 271,
           "rt": false,
-          "valid_from": "20261001",
+          "valid_from": "20261201",
           "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
@@ -2913,21 +2913,21 @@
           "license": "CC BY 4.0"
         },
         {
-          "id": "東濃鉄道（東濃鉄道（東鉄バス）可児営業所管内）",
-          "name": "東濃鉄道（東濃鉄道（東鉄バス）可児営業所管内）",
-          "pole_count": 179,
-          "rt": false,
-          "valid_from": "20261201",
-          "valid_to": "20270331",
-          "license": "CC BY 4.0"
-        },
-        {
           "id": "揖斐川町（揖斐川町ふれあいバス）",
           "name": "揖斐川町（揖斐川町ふれあいバス）",
           "pole_count": 174,
           "rt": false,
           "valid_from": "20260721",
           "valid_to": "20270930",
+          "license": "CC BY 4.0"
+        },
+        {
+          "id": "東濃鉄道（東濃鉄道（東鉄バス）可児営業所管内）",
+          "name": "東濃鉄道（東濃鉄道（東鉄バス）可児営業所管内）",
+          "pole_count": 174,
+          "rt": false,
+          "valid_from": "20261211",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -3561,7 +3561,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270324",
+          "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
         {
@@ -3570,7 +3570,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270324",
+          "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
         {
@@ -3579,7 +3579,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270324",
+          "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
         {
@@ -3597,7 +3597,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270324",
+          "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
         {
@@ -3606,7 +3606,7 @@
           "pole_count": 371,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270324",
+          "valid_to": "20270404",
           "license": "CC BY 4.0"
         },
         {
@@ -3624,7 +3624,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270324",
+          "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
         {
@@ -3651,7 +3651,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270324",
+          "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
         {
@@ -4418,7 +4418,7 @@
           "name": "明光バス株式会社",
           "pole_count": 428,
           "rt": false,
-          "valid_from": "20261201",
+          "valid_from": "20261222",
           "valid_to": "20271231",
           "license": "CC BY 4.0"
         },
@@ -4999,7 +4999,7 @@
           "pole_count": 1318,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270325",
+          "valid_to": "20261228",
           "area": "福山・尾道・府中",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・中国バス（CC0）",
@@ -5047,7 +5047,7 @@
           "pole_count": 665,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270325",
+          "valid_to": "20261228",
           "area": "福山・笠岡・井原",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・井笠バスカンパニー（CC0）",
@@ -5071,7 +5071,7 @@
           "pole_count": 544,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20270325",
+          "valid_to": "20261228",
           "area": "広島県福山市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・鞆鉄道（CC0）",
@@ -5508,7 +5508,7 @@
           "name": "香美市（香美市営バス）",
           "pole_count": 313,
           "rt": false,
-          "valid_from": "20261001",
+          "valid_from": "20261201",
           "valid_to": "20271001",
           "license": "CC BY 4.0"
         },
@@ -5535,7 +5535,7 @@
           "name": "仁淀川町（仁淀川町町民バス）",
           "pole_count": 207,
           "rt": false,
-          "valid_from": "20261201",
+          "valid_from": "20261221",
           "valid_to": "20270325",
           "license": "CC BY 4.0"
         },
@@ -5544,7 +5544,7 @@
           "name": "香南市（香南市営バス）",
           "pole_count": 202,
           "rt": false,
-          "valid_from": "20261101",
+          "valid_from": "20261201",
           "valid_to": "20271001",
           "license": "CC BY 4.0"
         },
@@ -5616,8 +5616,8 @@
           "name": "安芸市（安芸市「元気バス」）",
           "pole_count": 100,
           "rt": false,
-          "valid_from": "20261001",
-          "valid_to": "20270331",
+          "valid_from": "20261201",
+          "valid_to": "20270930",
           "license": "CC BY 4.0"
         },
         {
@@ -5661,7 +5661,7 @@
           "name": "宿毛市（宿毛市コミュニティバス「はなちゃんバス」）",
           "pole_count": 56,
           "rt": false,
-          "valid_from": "20261001",
+          "valid_from": "20261201",
           "valid_to": "20270410",
           "license": "CC BY 4.0"
         },
@@ -5670,7 +5670,7 @@
           "name": "香美市（香美市営バス デマンド）",
           "pole_count": 49,
           "rt": false,
-          "valid_from": "20261001",
+          "valid_from": "20261201",
           "valid_to": "20271001",
           "license": "CC BY 4.0"
         },
@@ -5819,7 +5819,7 @@
           "name": "日高村（日高村「周遊バス」）",
           "pole_count": 10,
           "rt": false,
-          "valid_from": "20261001",
+          "valid_from": "20261201",
           "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
@@ -5846,7 +5846,7 @@
           "name": "宿毛市（宿毛市「ゆるりんバス」）",
           "pole_count": 8,
           "rt": false,
-          "valid_from": "20260401",
+          "valid_from": "20261201",
           "valid_to": "20270430",
           "license": "CC BY 4.0"
         },
@@ -5871,8 +5871,8 @@
           "name": "宿毛市（宿毛市営定期船航路「沖の島航路」）",
           "pole_count": 4,
           "rt": false,
-          "valid_from": "20260801",
-          "valid_to": "20270810",
+          "valid_from": "20260810",
+          "valid_to": "20270811",
           "license": "CC BY 4.0"
         },
         {
@@ -6394,7 +6394,7 @@
           "pole_count": 4621,
           "rt": true,
           "valid_from": "20261204",
-          "valid_to": "20270325",
+          "valid_to": "20270326",
           "license": "CC BY 4.0"
         },
         {
@@ -6421,7 +6421,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270325",
+          "valid_to": "20270326",
           "license": "CC BY 4.0"
         },
         {
@@ -6718,7 +6718,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-22T11:08:55+09:00",
+  "generated_at": "2026-12-23T09:25:57+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
