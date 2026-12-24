@@ -1558,8 +1558,8 @@
           "name": "東京都交通局（都営バス）",
           "pole_count": 3596,
           "rt": true,
-          "valid_from": "20261223",
-          "valid_to": "20291222",
+          "valid_from": "20261224",
+          "valid_to": "20291223",
           "license": "CC BY 4.0"
         },
         {
@@ -1639,8 +1639,8 @@
           "name": "台東区コミュニティバス「めぐりん」",
           "pole_count": 127,
           "rt": false,
-          "valid_from": "20260301",
-          "valid_to": "20271231",
+          "valid_from": "20261218",
+          "valid_to": "20280630",
           "area": "東京都台東区",
           "license": "CC BY 4.0",
           "attribution": "台東区（ODPT / CC BY 4.0）",
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270527",
+          "valid_to": "20270528",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -1983,8 +1983,8 @@
           "name": "富山地方鉄道（富山地方鉄道バス）",
           "pole_count": 1041,
           "rt": false,
-          "valid_from": "20261203",
-          "valid_to": "20271202",
+          "valid_from": "20261223",
+          "valid_to": "20271222",
           "license": "CC0 1.0"
         },
         {
@@ -2800,8 +2800,8 @@
           "name": "岐阜市（岐阜市コミュニティバス）",
           "pole_count": 1031,
           "rt": false,
-          "valid_from": "20260901",
-          "valid_to": "20270831",
+          "valid_from": "20261223",
+          "valid_to": "20271222",
           "license": "CC BY 4.0"
         },
         {
@@ -3552,7 +3552,7 @@
           "pole_count": 920,
           "rt": false,
           "valid_from": "20261222",
-          "valid_to": "20270325",
+          "valid_to": "20270326",
           "license": "CC BY 4.0"
         },
         {
@@ -3561,7 +3561,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270325",
+          "valid_to": "20270326",
           "license": "CC BY 4.0"
         },
         {
@@ -3570,7 +3570,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270325",
+          "valid_to": "20270326",
           "license": "CC BY 4.0"
         },
         {
@@ -3579,7 +3579,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270325",
+          "valid_to": "20270326",
           "license": "CC BY 4.0"
         },
         {
@@ -3597,7 +3597,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270325",
+          "valid_to": "20270326",
           "license": "CC BY 4.0"
         },
         {
@@ -3624,7 +3624,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270325",
+          "valid_to": "20270326",
           "license": "CC BY 4.0"
         },
         {
@@ -3651,7 +3651,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270325",
+          "valid_to": "20270326",
           "license": "CC BY 4.0"
         },
         {
@@ -4961,8 +4961,8 @@
           "name": "広島電鉄（広電バス）",
           "pole_count": 2387,
           "rt": true,
-          "valid_from": "20261211",
-          "valid_to": "20270611",
+          "valid_from": "20261224",
+          "valid_to": "20270624",
           "area": "広島市・周辺（広電バス）",
           "area_en": "Hiroshima (Hiroden Bus)",
           "license": "CC0 1.0",
@@ -5034,8 +5034,8 @@
           "name": "呉市生活バス",
           "pole_count": 705,
           "rt": true,
-          "valid_from": "20261211",
-          "valid_to": "20270611",
+          "valid_from": "20261224",
+          "valid_to": "20270624",
           "area": "広島県呉市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・呉市生活バス（CC0）",
@@ -5094,8 +5094,8 @@
           "name": "廿日市市自主運行バス",
           "pole_count": 325,
           "rt": true,
-          "valid_from": "20261211",
-          "valid_to": "20270611",
+          "valid_from": "20261224",
+          "valid_to": "20270624",
           "area": "広島県廿日市市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・廿日市市（CC0）",
@@ -6394,7 +6394,7 @@
           "pole_count": 4621,
           "rt": true,
           "valid_from": "20261204",
-          "valid_to": "20270326",
+          "valid_to": "20270403",
           "license": "CC BY 4.0"
         },
         {
@@ -6421,7 +6421,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270326",
+          "valid_to": "20270327",
           "license": "CC BY 4.0"
         },
         {
@@ -6718,7 +6718,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-23T09:25:57+09:00",
+  "generated_at": "2026-12-24T09:16:27+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
