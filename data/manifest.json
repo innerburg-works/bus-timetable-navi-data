@@ -1558,8 +1558,8 @@
           "name": "東京都交通局（都営バス）",
           "pole_count": 3596,
           "rt": true,
-          "valid_from": "20261224",
-          "valid_to": "20291223",
+          "valid_from": "20261225",
+          "valid_to": "20291224",
           "license": "CC BY 4.0"
         },
         {
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270528",
+          "valid_to": "20270529",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -2542,7 +2542,7 @@
           "name": "須坂市（すざか市民バス）",
           "pole_count": 166,
           "rt": false,
-          "valid_from": "20261109",
+          "valid_from": "20261222",
           "valid_to": "20270430",
           "license": "CC BY 2.1 JP"
         },
@@ -3552,7 +3552,7 @@
           "pole_count": 920,
           "rt": false,
           "valid_from": "20261222",
-          "valid_to": "20270326",
+          "valid_to": "20270327",
           "license": "CC BY 4.0"
         },
         {
@@ -3561,7 +3561,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270326",
+          "valid_to": "20270327",
           "license": "CC BY 4.0"
         },
         {
@@ -3570,7 +3570,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270326",
+          "valid_to": "20270327",
           "license": "CC BY 4.0"
         },
         {
@@ -3579,7 +3579,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270326",
+          "valid_to": "20270327",
           "license": "CC BY 4.0"
         },
         {
@@ -3597,7 +3597,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270326",
+          "valid_to": "20270327",
           "license": "CC BY 4.0"
         },
         {
@@ -3624,7 +3624,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270326",
+          "valid_to": "20270327",
           "license": "CC BY 4.0"
         },
         {
@@ -3651,7 +3651,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270326",
+          "valid_to": "20270327",
           "license": "CC BY 4.0"
         },
         {
@@ -5391,7 +5391,7 @@
           "name": "直島町",
           "pole_count": 38,
           "rt": false,
-          "valid_from": "20260823",
+          "valid_from": "20261222",
           "valid_to": "20270531",
           "license": "CC BY 4.0"
         },
@@ -5454,7 +5454,7 @@
           "name": "高知東部交通株式会社（路線バス）",
           "pole_count": 601,
           "rt": false,
-          "valid_from": "20261001",
+          "valid_from": "20261201",
           "valid_to": "20270930",
           "license": "CC BY 4.0"
         },
@@ -5643,7 +5643,7 @@
           "name": "いの町（いの町営バス「伊野循環線」）",
           "pole_count": 67,
           "rt": false,
-          "valid_from": "20261201",
+          "valid_from": "20261224",
           "valid_to": "20271231",
           "license": "CC BY 4.0"
         },
@@ -5697,7 +5697,7 @@
           "name": "芸西村（芸西村「おでかけバス」）",
           "pole_count": 43,
           "rt": false,
-          "valid_from": "20260301",
+          "valid_from": "20261201",
           "valid_to": "20270401",
           "license": "CC BY 4.0"
         },
@@ -5706,7 +5706,7 @@
           "name": "北川村（北川村営バス）",
           "pole_count": 42,
           "rt": false,
-          "valid_from": "20261101",
+          "valid_from": "20261201",
           "valid_to": "20270930",
           "license": "CC BY 4.0"
         },
@@ -5751,7 +5751,7 @@
           "name": "大月町（大月町「まちなか循環線」）",
           "pole_count": 22,
           "rt": false,
-          "valid_from": "20260220",
+          "valid_from": "20261201",
           "valid_to": "20270401",
           "license": "CC BY 4.0"
         },
@@ -5760,7 +5760,7 @@
           "name": "いの町（いの町営バス「本川地区」）",
           "pole_count": 19,
           "rt": false,
-          "valid_from": "20261201",
+          "valid_from": "20261224",
           "valid_to": "20271231",
           "license": "CC BY 4.0"
         },
@@ -6421,7 +6421,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270327",
+          "valid_to": "20270328",
           "license": "CC BY 4.0"
         },
         {
@@ -6718,7 +6718,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-24T09:16:27+09:00",
+  "generated_at": "2026-12-25T09:09:10+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
