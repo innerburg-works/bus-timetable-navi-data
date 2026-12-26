@@ -45,8 +45,8 @@
           "name": "沿岸バス",
           "pole_count": 635,
           "rt": false,
-          "valid_from": "20261201",
-          "valid_to": "20270531",
+          "valid_from": "20261224",
+          "valid_to": "20270623",
           "area": "沿岸バス",
           "license": "CC BY 4.0",
           "attribution": "沿岸バス・ジョルダン株式会社・HODaP配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -58,8 +58,8 @@
           "name": "宗谷バス",
           "pole_count": 317,
           "rt": false,
-          "valid_from": "20261201",
-          "valid_to": "20271129",
+          "valid_from": "20261224",
+          "valid_to": "20271222",
           "area": "宗谷バス",
           "license": "CC BY 4.0",
           "attribution": "宗谷バス・ジョルダン株式会社・HODaP配信のGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -1111,8 +1111,8 @@
           "name": "関越交通バス",
           "pole_count": 2141,
           "rt": true,
-          "valid_from": "20261216",
-          "valid_to": "20271215",
+          "valid_from": "20261226",
+          "valid_to": "20271225",
           "area": "群馬県",
           "license": "CC BY 4.0",
           "attribution": "関越交通（ODPT / CC BY 4.0）",
@@ -1543,7 +1543,7 @@
     {
       "pref": 13,
       "name": "東京都",
-      "pole_count": 5605,
+      "pole_count": 5604,
       "index_url": "data/index/pref_13.json",
       "timetable_base": "data/timetables/pref_13",
       "bounds": {
@@ -1556,10 +1556,10 @@
         {
           "id": "東京都交通局（都営バス）",
           "name": "東京都交通局（都営バス）",
-          "pole_count": 3596,
+          "pole_count": 3595,
           "rt": true,
-          "valid_from": "20261225",
-          "valid_to": "20291224",
+          "valid_from": "20261226",
+          "valid_to": "20291225",
           "license": "CC BY 4.0"
         },
         {
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270529",
+          "valid_to": "20270530",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -2785,7 +2785,7 @@
     {
       "pref": 21,
       "name": "岐阜県",
-      "pole_count": 7346,
+      "pole_count": 7343,
       "index_url": "data/index/pref_21.json",
       "timetable_base": "data/timetables/pref_21",
       "bounds": {
@@ -2852,10 +2852,10 @@
         {
           "id": "北恵那交通",
           "name": "北恵那交通",
-          "pole_count": 316,
+          "pole_count": 313,
           "rt": false,
-          "valid_from": "20261023",
-          "valid_to": "20271008",
+          "valid_from": "20261222",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -3552,7 +3552,7 @@
           "pole_count": 920,
           "rt": false,
           "valid_from": "20261222",
-          "valid_to": "20270327",
+          "valid_to": "20270328",
           "license": "CC BY 4.0"
         },
         {
@@ -3561,7 +3561,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270327",
+          "valid_to": "20270328",
           "license": "CC BY 4.0"
         },
         {
@@ -3570,7 +3570,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270327",
+          "valid_to": "20270328",
           "license": "CC BY 4.0"
         },
         {
@@ -3579,7 +3579,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270327",
+          "valid_to": "20270328",
           "license": "CC BY 4.0"
         },
         {
@@ -3597,7 +3597,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270327",
+          "valid_to": "20270328",
           "license": "CC BY 4.0"
         },
         {
@@ -3624,7 +3624,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270327",
+          "valid_to": "20270328",
           "license": "CC BY 4.0"
         },
         {
@@ -3651,7 +3651,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270327",
+          "valid_to": "20270328",
           "license": "CC BY 4.0"
         },
         {
@@ -4999,7 +4999,7 @@
           "pole_count": 1318,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20261228",
+          "valid_to": "20270401",
           "area": "福山・尾道・府中",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・中国バス（CC0）",
@@ -5047,7 +5047,7 @@
           "pole_count": 665,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20261228",
+          "valid_to": "20270401",
           "area": "福山・笠岡・井原",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・井笠バスカンパニー（CC0）",
@@ -5071,7 +5071,7 @@
           "pole_count": 544,
           "rt": true,
           "valid_from": "20261102",
-          "valid_to": "20261228",
+          "valid_to": "20270401",
           "area": "広島県福山市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・鞆鉄道（CC0）",
@@ -5769,8 +5769,8 @@
           "name": "とさでん交通株式会社（空港連絡バス）",
           "pole_count": 17,
           "rt": true,
-          "valid_from": "20261201",
-          "valid_to": "20270115",
+          "valid_from": "20261226",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -6402,7 +6402,7 @@
           "name": "熊本都市バス",
           "pole_count": 628,
           "rt": true,
-          "valid_from": "20261201",
+          "valid_from": "20261226",
           "valid_to": "20270407",
           "license": "CC BY 4.0"
         },
@@ -6421,7 +6421,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270328",
+          "valid_to": "20270329",
           "license": "CC BY 4.0"
         },
         {
@@ -6718,7 +6718,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-25T09:09:10+09:00",
+  "generated_at": "2026-12-26T09:00:07+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
