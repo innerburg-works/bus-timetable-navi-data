@@ -28,7 +28,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
       - name: Check GTFS versions and patch definitions
         id: versions
         run: |
@@ -44,6 +43,11 @@ jobs:
           python3 scripts/prepare_gtfs_sync.py \
             --raw-dir "$GTFS_RAW_DIR" --state "$GTFS_STATE" --published-data-dir data \
             --github-output "$GITHUB_OUTPUT" --summary "$GITHUB_STEP_SUMMARY" "${args[@]}"
+
+      - uses: actions/setup-node@v4
+        if: steps.versions.outputs.changed == 'true'
+        with:
+          node-version: '22'
 
       - name: Rebuild shards, merge public extra feeds, and reapply temporary timetable patches
         if: steps.versions.outputs.changed == 'true'
@@ -73,6 +77,8 @@ jobs:
             --mode verify-preservation \
             --published-data-dir data \
             --staging-data-dir "$GTFS_SITE_DIR/data"
+          set -o pipefail
+          node scripts/apply_year_end_2026.cjs --data-dir "$GTFS_SITE_DIR/data" | tee -a "$GITHUB_STEP_SUMMARY"
           python3 scripts/audit_public_data.py --generated-only --data-dir "$GTFS_SITE_DIR/data"
 
       - name: Commit and push generated data

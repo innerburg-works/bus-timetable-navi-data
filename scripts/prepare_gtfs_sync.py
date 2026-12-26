@@ -193,6 +193,9 @@ def prepare(raw_dir: Path, state_path: Path, data_dir: Path, force: bool,
     patches_hash = hashlib.sha256(
         Path(__file__).with_name("timetable_patches.json").read_bytes()
     ).hexdigest()
+    year_end_hash = hashlib.sha256(
+        Path(__file__).with_name("year_end_2026.json").read_bytes()
+    ).hexdigest()
     extra_versions, extra_details = check_extra_public_feeds(raw_dir)
     previous = json.loads(state_path.read_text(encoding="utf-8")) if state_path.is_file() else {}
     # 取得失敗した追加フィードは前回ハッシュを引き継ぎ、単発通信エラーによる無限再構築を防止
@@ -205,6 +208,7 @@ def prepare(raw_dir: Path, state_path: Path, data_dir: Path, force: bool,
         "catalog_sha256": catalog_hash,
         "toei_sha256": toei_hash,
         "patches_sha256": patches_hash,
+        "year_end_sha256": year_end_hash,
         "extra_feeds_sha256": extra_hash,
     }
     if not force and {"feed_slots", "feed_versions", "extra_feed_versions"} <= previous.keys() and previous.items() >= state.items():

@@ -1,0 +1,586 @@
+{
+  "base_revision": "aa524fc",
+  "checked_on": "2026-12-26",
+  "rules": [
+    {
+      "pref": 13,
+      "operator": "東京都交通局（都営バス）",
+      "label": "草63・池袋方面の大晦日",
+      "url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026121712954_h.html",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "草63",
+          "origin": "雷門一丁目",
+          "destination": "池袋駅東口",
+          "stop": "雷門一丁目",
+          "remove": {
+            "times": [
+              "21:35"
+            ]
+          }
+        },
+        {
+          "route": "草63",
+          "origin": "雷門一丁目",
+          "destination": "池袋駅東口",
+          "stop": "浅草雷門",
+          "remove": {
+            "times": [
+              "21:37"
+            ]
+          }
+        },
+        {
+          "route": "草63",
+          "origin": "雷門一丁目",
+          "destination": "巣鴨駅前",
+          "stop": "雷門一丁目",
+          "remove": {
+            "times": [
+              "21:55"
+            ]
+          }
+        },
+        {
+          "route": "草63",
+          "origin": "雷門一丁目",
+          "destination": "巣鴨駅前",
+          "stop": "浅草雷門",
+          "remove": {
+            "times": [
+              "21:57"
+            ]
+          }
+        }
+      ],
+      "rows": 4,
+      "expected": {
+        "2026-12-31": {
+          "before": "1299e23766c2848947dcee688bb050c524e82794013cfd5cca214bd3c75ff554",
+          "after": "b1a03a2a2de90a02c833194fbfbb115f640a5b7eaf56bcb88e693a94237a3c6d",
+          "removed": 4
+        }
+      }
+    },
+    {
+      "pref": 13,
+      "operator": "東京都交通局（都営バス）",
+      "label": "草63・池袋駅東口行きの三が日",
+      "url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026121712954_h.html",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "草63",
+          "origin": "雷門一丁目",
+          "destination": "池袋駅東口",
+          "stop": "雷門一丁目",
+          "remove": {
+            "window": [
+              "09:29",
+              "18:52"
+            ]
+          }
+        },
+        {
+          "route": "草63",
+          "origin": "雷門一丁目",
+          "destination": "池袋駅東口",
+          "stop": "浅草雷門",
+          "remove": {
+            "window": [
+              "09:31",
+              "18:54"
+            ]
+          }
+        }
+      ],
+      "rows": 2,
+      "expected": {
+        "2027-01-01": {
+          "before": "a31eb68aaf20f34851b6d07a48eec2a3cd0a0aa95cf841959c7f133d4b7b60f7",
+          "after": "b074220ee98605d912c97b19fe90e09764c21e02658cc5eac5e2331cd7aa63ca",
+          "removed": 98
+        },
+        "2027-01-02": {
+          "before": "a31eb68aaf20f34851b6d07a48eec2a3cd0a0aa95cf841959c7f133d4b7b60f7",
+          "after": "b074220ee98605d912c97b19fe90e09764c21e02658cc5eac5e2331cd7aa63ca",
+          "removed": 98
+        },
+        "2027-01-03": {
+          "before": "a31eb68aaf20f34851b6d07a48eec2a3cd0a0aa95cf841959c7f133d4b7b60f7",
+          "after": "b074220ee98605d912c97b19fe90e09764c21e02658cc5eac5e2331cd7aa63ca",
+          "removed": 98
+        }
+      }
+    },
+    {
+      "pref": 13,
+      "operator": "東京都交通局（都営バス）",
+      "label": "草64・浅草雷門南の22時00分発",
+      "url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026121712954_h.html",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "草64",
+          "origin": "浅草雷門南",
+          "destination": "とげぬき地蔵前",
+          "stop": "浅草雷門南",
+          "remove": {
+            "times": [
+              "22:00"
+            ]
+          }
+        }
+      ],
+      "rows": 1,
+      "expected": {
+        "2026-12-31": {
+          "before": "b49425409bfc0fe427e5af5692f43830234eda41ce34ae9217e14542409e175f",
+          "after": "c967b1ba6fffc33a7ceb9245e5c42744c6308ac7aabe9d5a126afdf9c7367a83",
+          "removed": 1
+        }
+      }
+    },
+    {
+      "pref": 13,
+      "operator": "東京都交通局（都営バス）",
+      "label": "草64・池袋駅東口行きの三が日",
+      "url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026121712954_h.html",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "草64",
+          "origin": "浅草雷門南",
+          "destination": "池袋駅東口",
+          "stop": "浅草雷門南",
+          "remove": {
+            "window": [
+              "09:33",
+              "19:09"
+            ]
+          }
+        }
+      ],
+      "rows": 1,
+      "expected": {
+        "2027-01-01": {
+          "before": "1233ec067b616c1cf6374f6129c327355d56a312fd572c64fbc904be44b72539",
+          "after": "8101ce55b58e59781085861c0f74f136b8555d927a5b8c77a93667bdaae13fd7",
+          "removed": 32
+        },
+        "2027-01-02": {
+          "before": "1233ec067b616c1cf6374f6129c327355d56a312fd572c64fbc904be44b72539",
+          "after": "8101ce55b58e59781085861c0f74f136b8555d927a5b8c77a93667bdaae13fd7",
+          "removed": 32
+        },
+        "2027-01-03": {
+          "before": "1233ec067b616c1cf6374f6129c327355d56a312fd572c64fbc904be44b72539",
+          "after": "8101ce55b58e59781085861c0f74f136b8555d927a5b8c77a93667bdaae13fd7",
+          "removed": 32
+        }
+      }
+    },
+    {
+      "pref": 13,
+      "operator": "東京都交通局（都営バス）",
+      "label": "東42-3・南千住方面の浅草雷門",
+      "url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/bus/2026/bus_i_2026121712954_h.html",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "東42-3",
+          "origin": "浅草雷門",
+          "destination": "南千住車庫前",
+          "stop": "浅草雷門",
+          "remove": {
+            "window": [
+              "11:05",
+              "18:40"
+            ]
+          }
+        }
+      ],
+      "rows": 1,
+      "expected": {
+        "2027-01-01": {
+          "before": "153b60bd05b41424caaea074f53ac7877d51b502dcc2213d4da1d2857a3f8aea",
+          "after": "fa135a44878891aefb37835225ff313d059c2909fa687e81486fe78f4b22f2be",
+          "removed": 9
+        },
+        "2027-01-02": {
+          "before": "153b60bd05b41424caaea074f53ac7877d51b502dcc2213d4da1d2857a3f8aea",
+          "after": "fa135a44878891aefb37835225ff313d059c2909fa687e81486fe78f4b22f2be",
+          "removed": 9
+        },
+        "2027-01-03": {
+          "before": "153b60bd05b41424caaea074f53ac7877d51b502dcc2213d4da1d2857a3f8aea",
+          "after": "fa135a44878891aefb37835225ff313d059c2909fa687e81486fe78f4b22f2be",
+          "removed": 9
+        }
+      }
+    },
+    {
+      "pref": 43,
+      "operator": "熊本都市バス",
+      "label": "国立病院シャトル",
+      "url": "https://www.kumamoto-toshibus.co.jp/wp-toshibus/wp-content/uploads/1960a6e186d0cb6b92f2047d1c23c90f.pdf",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "-:水道町→桜町バスターミナル→国立病院",
+          "origin": "水道町",
+          "destination": "国立病院構内"
+        },
+        {
+          "route": "-:通町筋→桜町バスターミナル→国立病院",
+          "origin": "通町筋",
+          "destination": "国立病院構内"
+        },
+        {
+          "route": "-:国立病院→桜町バスターミナル→水道町",
+          "origin": "国立病院(構内)",
+          "destination": "水道町"
+        }
+      ],
+      "rows": 22,
+      "expected": {
+        "2026-12-29": {
+          "before": "a11e8252713afcd4845c66fe1a98430f6d747033042d9ded275d38d24451a813",
+          "after": "ff878f71341a67131672a00cca3e558fad21d85c531d828e7dbe0c2df8171199",
+          "removed": 63
+        },
+        "2026-12-30": {
+          "before": "a11e8252713afcd4845c66fe1a98430f6d747033042d9ded275d38d24451a813",
+          "after": "ff878f71341a67131672a00cca3e558fad21d85c531d828e7dbe0c2df8171199",
+          "removed": 63
+        }
+      }
+    },
+    {
+      "pref": 42,
+      "operator": "長崎県営バス",
+      "label": "シーハットおおむらの乗り場休止",
+      "url": "https://www.keneibus.jp/news/2001.html",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "萱瀬線",
+          "stop": "シーハットおおむら"
+        },
+        {
+          "route": "野岳線",
+          "stop": "シーハットおおむら"
+        },
+        {
+          "route": "大村南部循環線",
+          "stop": "シーハットおおむら"
+        }
+      ],
+      "rows": 9,
+      "expected": {
+        "2026-12-29": {
+          "before": "78242971b4ff557164768a8c3d8d83450b9b32075336cb48cace718491722088",
+          "after": "198bc077af9314ebe6f207a9c1a12fd9e361304df7a180f10790ee13a7123a2b",
+          "removed": 30
+        },
+        "2026-12-30": {
+          "before": "78242971b4ff557164768a8c3d8d83450b9b32075336cb48cace718491722088",
+          "after": "198bc077af9314ebe6f207a9c1a12fd9e361304df7a180f10790ee13a7123a2b",
+          "removed": 30
+        },
+        "2026-12-31": {
+          "before": "59a72b98d03a188ab84e7e8856d601bd50ecc6ac4627a7a9c88be69a247f1747",
+          "after": "198bc077af9314ebe6f207a9c1a12fd9e361304df7a180f10790ee13a7123a2b",
+          "removed": 35
+        },
+        "2027-01-01": {
+          "before": "59a72b98d03a188ab84e7e8856d601bd50ecc6ac4627a7a9c88be69a247f1747",
+          "after": "198bc077af9314ebe6f207a9c1a12fd9e361304df7a180f10790ee13a7123a2b",
+          "removed": 35
+        },
+        "2027-01-02": {
+          "before": "200667622ca964140a97c02476425a5a483b102920bb92363927f82b4c328ec1",
+          "after": "198bc077af9314ebe6f207a9c1a12fd9e361304df7a180f10790ee13a7123a2b",
+          "removed": 30
+        },
+        "2027-01-03": {
+          "before": "78242971b4ff557164768a8c3d8d83450b9b32075336cb48cace718491722088",
+          "after": "198bc077af9314ebe6f207a9c1a12fd9e361304df7a180f10790ee13a7123a2b",
+          "removed": 30
+        }
+      }
+    },
+    {
+      "pref": 34,
+      "operator": "広島交通（広交観光・井原線含む）",
+      "label": "高陽・毘沙門台線",
+      "url": "https://hiroko-group.co.jp/kotsu/new_year-dia.html",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "高陽・毘沙門台線",
+          "origin": "高陽車庫",
+          "destination": "毘沙門台駐車場"
+        },
+        {
+          "route": "高陽・毘沙門台線",
+          "origin": "毘沙門台駐車場",
+          "destination": "高陽車庫"
+        }
+      ],
+      "rows": 78,
+      "expected": {
+        "2026-12-29": {
+          "before": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "after": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "removed": 0
+        },
+        "2026-12-30": {
+          "before": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "after": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "removed": 0
+        },
+        "2026-12-31": {
+          "before": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "after": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "removed": 0
+        },
+        "2027-01-01": {
+          "before": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "after": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "removed": 0
+        },
+        "2027-01-02": {
+          "before": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "after": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "removed": 0
+        },
+        "2027-01-03": {
+          "before": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "after": "365a91e13b9b4c5c271404e3ddc047bf9f9044c752aa4fae26945aa8860dfd32",
+          "removed": 0
+        }
+      }
+    },
+    {
+      "pref": 34,
+      "operator": "広島交通（広交観光・井原線含む）",
+      "label": "桐原線と桧山線",
+      "url": "https://hiroko-group.co.jp/kotsu/new_year-dia.html",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "桐原線",
+          "origin": "桐原",
+          "destination": "可部駅前"
+        },
+        {
+          "route": "桐原線",
+          "origin": "可部駅前",
+          "destination": "桐原"
+        },
+        {
+          "route": "桧山線",
+          "origin": "市川桧山",
+          "destination": "桐陽台駐車場"
+        },
+        {
+          "route": "桧山線",
+          "origin": "桐陽台駐車場",
+          "destination": "市川桧山"
+        },
+        {
+          "route": "桧山線",
+          "origin": "市川桧山",
+          "destination": "大林車庫"
+        },
+        {
+          "route": "桧山線",
+          "origin": "大林車庫",
+          "destination": "市川桧山"
+        }
+      ],
+      "rows": 77,
+      "expected": {
+        "2026-12-31": {
+          "before": "4daabfa5f55423de1cb3b164169c092ef09d741a55549e95fe5a149497d4ce2c",
+          "after": "4daabfa5f55423de1cb3b164169c092ef09d741a55549e95fe5a149497d4ce2c",
+          "removed": 0
+        },
+        "2027-01-01": {
+          "before": "4daabfa5f55423de1cb3b164169c092ef09d741a55549e95fe5a149497d4ce2c",
+          "after": "4daabfa5f55423de1cb3b164169c092ef09d741a55549e95fe5a149497d4ce2c",
+          "removed": 0
+        },
+        "2027-01-02": {
+          "before": "4daabfa5f55423de1cb3b164169c092ef09d741a55549e95fe5a149497d4ce2c",
+          "after": "4daabfa5f55423de1cb3b164169c092ef09d741a55549e95fe5a149497d4ce2c",
+          "removed": 0
+        },
+        "2027-01-03": {
+          "before": "4daabfa5f55423de1cb3b164169c092ef09d741a55549e95fe5a149497d4ce2c",
+          "after": "4daabfa5f55423de1cb3b164169c092ef09d741a55549e95fe5a149497d4ce2c",
+          "removed": 0
+        }
+      }
+    },
+    {
+      "pref": 34,
+      "operator": "エイチ・ディー西広島（ボン・バス）",
+      "label": "明山台とフジハイツの循環バス",
+      "url": "https://www.bonbus.co.jp/pages/53?b_id=295&detail=1&r_id=136",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "フジハイツ循環線(反時計回り)",
+          "origin": "西広島駅北口"
+        },
+        {
+          "route": "フジハイツ循環線(時計回り)",
+          "origin": "西広島駅北口"
+        },
+        {
+          "route": "フジハイツ循環線",
+          "origin": "西広島駅北口"
+        },
+        {
+          "route": "明山台循環線(反時計回り)",
+          "origin": "西広島駅北口"
+        },
+        {
+          "route": "明山台循環線(時計回り)",
+          "origin": "西広島駅北口"
+        },
+        {
+          "route": "明山台循環線(時計回り)",
+          "origin": "閑静園",
+          "destination": "西広島駅北口"
+        }
+      ],
+      "rows": 51,
+      "expected": {
+        "2027-01-01": {
+          "before": "02d89ca1403af5bd6d252e7f3b6fe9f2cd824f787e192f3d3933271f0dc49d84",
+          "after": "8466ed575e6059a1aa58720e9e9151457c58d7d7afc0b267cb1aa5b8ec09e6a7",
+          "removed": 263
+        },
+        "2027-01-02": {
+          "before": "58899772132e9aa86b642132eded7a9880ec0cd81f3261d94e099bba82bea173",
+          "after": "8466ed575e6059a1aa58720e9e9151457c58d7d7afc0b267cb1aa5b8ec09e6a7",
+          "removed": 243
+        }
+      }
+    },
+    {
+      "pref": 34,
+      "operator": "エイチ・ディー西広島（ボン・バス）",
+      "label": "石内南四丁目の免許センター方面区間",
+      "url": "https://www.bonbus.co.jp/pages/53?b_id=295&detail=1&r_id=136",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "17 ジアウトレット広島線",
+          "origin": "八丁堀",
+          "destination": "免許センター",
+          "stop": "石内南四丁目"
+        },
+        {
+          "route": "17 ジアウトレット広島線",
+          "origin": "免許センター",
+          "destination": "八丁堀",
+          "stop": "石内南四丁目"
+        }
+      ],
+      "rows": 2,
+      "expected": {
+        "2026-12-29": {
+          "before": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "after": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "removed": 0
+        },
+        "2026-12-30": {
+          "before": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "after": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "removed": 0
+        },
+        "2026-12-31": {
+          "before": "6eb8ffcd3fcd77d5d84ca77a6c7d251b91b78022435fe1998e8d5ab169291248",
+          "after": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "removed": 10
+        },
+        "2027-01-01": {
+          "before": "6eb8ffcd3fcd77d5d84ca77a6c7d251b91b78022435fe1998e8d5ab169291248",
+          "after": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "removed": 10
+        },
+        "2027-01-02": {
+          "before": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "after": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "removed": 0
+        },
+        "2027-01-03": {
+          "before": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "after": "f5a69fac50cddb219934a341cc447b6f686bbbca8fc07655276662a70b637479",
+          "removed": 0
+        }
+      }
+    },
+    {
+      "pref": 34,
+      "operator": "エイチ・ディー西広島（ボン・バス）",
+      "label": "学院東門前と日生東団地の乗り場",
+      "url": "https://www.bonbus.co.jp/pages/53?b_id=295&detail=1&r_id=136",
+      "remove": "all",
+      "selectors": [
+        {
+          "route": "14H 共立ハイツ線",
+          "stop": "学院東門前"
+        },
+        {
+          "route": "14 共立ハイツ線",
+          "stop": "学院東門前"
+        },
+        {
+          "route": "11-2 大迫団地線",
+          "stop": "日生東団地"
+        },
+        {
+          "route": "11-52 大迫団地線",
+          "stop": "日生東団地"
+        },
+        {
+          "route": "11H 大迫団地線",
+          "stop": "日生東団地"
+        },
+        {
+          "route": "11 大迫団地線",
+          "stop": "日生東団地"
+        }
+      ],
+      "rows": 6,
+      "expected": {
+        "2026-12-31": {
+          "before": "cb1d723d957f251b3721a83b6a9669deb9c5da60e27db20101d610d879401260",
+          "after": "2b4483009ea98b495960798cbb1f4f3e432a4e6e86005d0fa6715139624195b6",
+          "removed": 22
+        },
+        "2027-01-01": {
+          "before": "cb1d723d957f251b3721a83b6a9669deb9c5da60e27db20101d610d879401260",
+          "after": "2b4483009ea98b495960798cbb1f4f3e432a4e6e86005d0fa6715139624195b6",
+          "removed": 22
+        },
+        "2027-01-02": {
+          "before": "7737756fa884700645ff062bb499816854892f6656804c82aa19a2b53ba6d802",
+          "after": "2b4483009ea98b495960798cbb1f4f3e432a4e6e86005d0fa6715139624195b6",
+          "removed": 17
+        },
+        "2027-01-03": {
+          "before": "7737756fa884700645ff062bb499816854892f6656804c82aa19a2b53ba6d802",
+          "after": "2b4483009ea98b495960798cbb1f4f3e432a4e6e86005d0fa6715139624195b6",
+          "removed": 17
+        }
+      }
+    }
+  ]
+}
