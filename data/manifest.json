@@ -80,7 +80,7 @@
           "name": "ニセコバス",
           "pole_count": 189,
           "rt": false,
-          "valid_from": "20261128",
+          "valid_from": "20261211",
           "valid_to": "20270925",
           "area": "ニセコバス",
           "license": "CC BY 4.0",
@@ -1558,8 +1558,8 @@
           "name": "東京都交通局（都営バス）",
           "pole_count": 3595,
           "rt": true,
-          "valid_from": "20261226",
-          "valid_to": "20291225",
+          "valid_from": "20261227",
+          "valid_to": "20291226",
           "license": "CC BY 4.0"
         },
         {
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270530",
+          "valid_to": "20270531",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -3552,7 +3552,7 @@
           "pole_count": 920,
           "rt": false,
           "valid_from": "20261222",
-          "valid_to": "20270328",
+          "valid_to": "20270329",
           "license": "CC BY 4.0"
         },
         {
@@ -3561,7 +3561,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270328",
+          "valid_to": "20270329",
           "license": "CC BY 4.0"
         },
         {
@@ -3570,7 +3570,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270328",
+          "valid_to": "20270329",
           "license": "CC BY 4.0"
         },
         {
@@ -3579,7 +3579,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270328",
+          "valid_to": "20270329",
           "license": "CC BY 4.0"
         },
         {
@@ -3597,7 +3597,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270328",
+          "valid_to": "20270329",
           "license": "CC BY 4.0"
         },
         {
@@ -3624,7 +3624,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270328",
+          "valid_to": "20270329",
           "license": "CC BY 4.0"
         },
         {
@@ -3651,7 +3651,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270328",
+          "valid_to": "20270329",
           "license": "CC BY 4.0"
         },
         {
@@ -4526,7 +4526,7 @@
     {
       "pref": 31,
       "name": "鳥取県",
-      "pole_count": 4303,
+      "pole_count": 4300,
       "index_url": "data/index/pref_31.json",
       "timetable_base": "data/timetables/pref_31",
       "bounds": {
@@ -4565,7 +4565,7 @@
         {
           "id": "ext_tottori_kotoura",
           "name": "琴浦町営バス（ことうらバス）",
-          "pole_count": 292,
+          "pole_count": 289,
           "rt": false,
           "valid_from": "20261208",
           "valid_to": "20270607",
@@ -6421,7 +6421,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270329",
+          "valid_to": "20270330",
           "license": "CC BY 4.0"
         },
         {
@@ -6718,7 +6718,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-26T09:00:07+09:00",
+  "generated_at": "2026-12-27T08:39:39+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
