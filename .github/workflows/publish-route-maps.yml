@@ -19,7 +19,7 @@ jobs:
   publish:
     if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository))
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,13 +40,13 @@ jobs:
           sha=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '.commit')
           [[ "$sha" =~ ^[a-f0-9]{40}$ ]]
           pointer="$RUNNER_TEMP/current-route-maps.json"
-          if curl -fsS --max-time 15 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/route-maps/current.json" -o "$pointer" && [[ $(jq -r '.source' "$pointer") == "$sha" ]]; then
-            echo "- Route maps are already published for $sha." >> "$GITHUB_STEP_SUMMARY"
-            exit 0
+          if gh api "repos/$GITHUB_REPOSITORY/contents/current.json?ref=route-maps" --jq '.content' 2>/dev/null | base64 -d > "$pointer" && [[ $(jq -r '.source' "$pointer") == "$sha" ]]; then
+            echo "- Route maps already built for $sha; checking the public site again." >> "$GITHUB_STEP_SUMMARY"
+            echo "already_published=true" >> "$GITHUB_OUTPUT"
           fi
           echo "sha=$sha" >> "$GITHUB_OUTPUT"
       - name: Download and verify the published snapshot
-        if: steps.source.outputs.sha != ''
+        if: steps.source.outputs.sha != '' && steps.source.outputs.already_published != 'true'
         env:
           SOURCE: ${{ steps.source.outputs.sha }}
         run: |
@@ -56,16 +56,25 @@ jobs:
           curl -fsSL --retry 3 --max-time 20 https://innerburg-works.github.io/bus-timetable-navi-data/data/manifest.json -o "$RUNNER_TEMP/live-manifest.json"
           cmp "$RUNNER_TEMP/live-manifest.json" "$RUNNER_TEMP/route-map-source/data/manifest.json"
       - name: Rebuild the catalog and verify all sitemap URLs
-        if: steps.source.outputs.sha != ''
+        if: steps.source.outputs.sha != '' && steps.source.outputs.already_published != 'true'
         run: |
           node scripts/route-maps/build.js "$RUNNER_TEMP/route-map-source" "$RUNNER_TEMP/new-route-maps"
           python3 scripts/route-maps/verify.py "$RUNNER_TEMP/new-route-maps"
       - name: Publish the verified files and switch the release pointer
-        if: steps.source.outputs.sha != ''
+        if: steps.source.outputs.sha != '' && steps.source.outputs.already_published != 'true'
         env:
           SOURCE: ${{ steps.source.outputs.sha }}
           GH_TOKEN: ${{ github.token }}
         run: bash scripts/route-maps/publish.sh "$RUNNER_TEMP/new-route-maps"
+      - name: Retrieve already published sitemap files for live verification
+        if: steps.source.outputs.already_published == 'true'
+        env:
+          SOURCE: ${{ steps.source.outputs.sha }}
+        run: |
+          git clone --depth=1 --filter=blob:none --sparse --single-branch --branch route-maps \
+            "https://github.com/$GITHUB_REPOSITORY.git" "$RUNNER_TEMP/new-route-maps"
+          git -C "$RUNNER_TEMP/new-route-maps" sparse-checkout set route-map-sitemaps
+          [[ $(jq -r '.source' "$RUNNER_TEMP/new-route-maps/current.json") == "$SOURCE" ]]
       - name: Check the live sitemap and route URLs
         if: steps.source.outputs.sha != ''
         env:

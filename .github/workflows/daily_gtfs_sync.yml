@@ -131,7 +131,7 @@ jobs:
           if [[ "$latest" != "$sha"$'\t'building && "$latest" != "$sha"$'\t'queued ]]; then
             gh api -X POST "$endpoint" --silent
           fi
-          for attempt in {1..24}; do
+          for attempt in {1..60}; do
             latest=$(gh api "$endpoint/latest" --jq '[.commit, .status] | @tsv')
             if [[ "$latest" == "$sha"$'\t'built ]]; then
               echo "- GitHub Pages: $sha の公開完了" >> "$GITHUB_STEP_SUMMARY"
@@ -143,7 +143,7 @@ jobs:
             fi
             sleep 10
           done
-          echo "::error::GitHub Pages did not publish $sha within four minutes."
+          echo "::error::GitHub Pages did not publish $sha within ten minutes."
           exit 1
       - name: Report ranking refresh failure
         if: steps.rankings.outcome == 'failure'
