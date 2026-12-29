@@ -120,7 +120,7 @@
     {
       "pref": 2,
       "name": "青森県",
-      "pole_count": 6151,
+      "pole_count": 6129,
       "index_url": "data/index/pref_02.json",
       "timetable_base": "data/timetables/pref_02",
       "bounds": {
@@ -142,10 +142,10 @@
         {
           "id": "aomori_city",
           "name": "青森市営バス",
-          "pole_count": 798,
+          "pole_count": 776,
           "rt": true,
-          "valid_from": "20261201",
-          "valid_to": "20271130",
+          "valid_from": "20261229",
+          "valid_to": "20271228",
           "area": "青森市",
           "license": "CC BY 4.0",
           "attribution": "青森市企業局交通部（ODPT / CC BY 4.0）",
@@ -240,8 +240,8 @@
           "name": "十和田市（十和田市コミュニティバス）",
           "pole_count": 134,
           "rt": false,
-          "valid_from": "20251106",
-          "valid_to": "20261231",
+          "valid_from": "20261228",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -907,8 +907,8 @@
           "name": "柳津町（柳津町町民バス”ふれあい号”）",
           "pole_count": 31,
           "rt": false,
-          "valid_from": "20261019",
-          "valid_to": "20261228",
+          "valid_from": "20260527",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -1147,8 +1147,8 @@
           "name": "永井運輸株式会社（永井バス）",
           "pole_count": 399,
           "rt": true,
-          "valid_from": "20261001",
-          "valid_to": "20270930",
+          "valid_from": "20261228",
+          "valid_to": "20271227",
           "license": "CC BY 4.0"
         },
         {
@@ -1543,7 +1543,7 @@
     {
       "pref": 13,
       "name": "東京都",
-      "pole_count": 5604,
+      "pole_count": 5602,
       "index_url": "data/index/pref_13.json",
       "timetable_base": "data/timetables/pref_13",
       "bounds": {
@@ -1556,10 +1556,10 @@
         {
           "id": "東京都交通局（都営バス）",
           "name": "東京都交通局（都営バス）",
-          "pole_count": 3595,
+          "pole_count": 3593,
           "rt": true,
-          "valid_from": "20261228",
-          "valid_to": "20291227",
+          "valid_from": "20261229",
+          "valid_to": "20291228",
           "license": "CC BY 4.0"
         },
         {
@@ -1796,8 +1796,8 @@
           "name": "葛飾区（さくら）",
           "pole_count": 11,
           "rt": false,
-          "valid_from": "20260104",
-          "valid_to": "20261229",
+          "valid_from": "20261229",
+          "valid_to": "20271229",
           "license": "CC BY 4.0"
         },
         {
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270601",
+          "valid_to": "20270602",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -2479,7 +2479,7 @@
           "name": "南信州地域交通問題協議会（南信州広域連合）（【信南交通㈱】W0駒場線/E0 阿島線/E1遠山郷線）",
           "pole_count": 288,
           "rt": false,
-          "valid_from": "20260401",
+          "valid_from": "20261225",
           "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
@@ -2560,7 +2560,7 @@
           "name": "南信州地域交通問題協議会（南信州広域連合）（【喬木村】E3喬木大島線せせらぎ/E4氏乗線そよかぜ/E5 たかぎコミュニティバス阿島線/E6 たかぎコミュニティバス伊久間線/E7たかぎコミュニティバス厚生病院線/E8上平線/E9富田線）",
           "pole_count": 152,
           "rt": false,
-          "valid_from": "20261106",
+          "valid_from": "20261225",
           "valid_to": "20270129",
           "license": "CC BY 4.0"
         },
@@ -2785,7 +2785,7 @@
     {
       "pref": 21,
       "name": "岐阜県",
-      "pole_count": 7343,
+      "pole_count": 7370,
       "index_url": "data/index/pref_21.json",
       "timetable_base": "data/timetables/pref_21",
       "bounds": {
@@ -2994,6 +2994,15 @@
           "license": "CC BY 4.0"
         },
         {
+          "id": "多治見市（ききょうバス）",
+          "name": "多治見市（ききょうバス）",
+          "pole_count": 88,
+          "rt": false,
+          "valid_from": "20261214",
+          "valid_to": "20270930",
+          "license": "CC BY 4.0"
+        },
+        {
           "id": "笠松町（笠松町公共施設巡回町民バス）",
           "name": "笠松町（笠松町公共施設巡回町民バス）",
           "pole_count": 70,
@@ -3018,15 +3027,6 @@
           "rt": false,
           "valid_from": "20260401",
           "valid_to": "20270331",
-          "license": "CC BY 4.0"
-        },
-        {
-          "id": "多治見市（ききょうバス）",
-          "name": "多治見市（ききょうバス）",
-          "pole_count": 61,
-          "rt": false,
-          "valid_from": "20261105",
-          "valid_to": "20270930",
           "license": "CC BY 4.0"
         },
         {
@@ -3552,7 +3552,7 @@
           "pole_count": 920,
           "rt": false,
           "valid_from": "20261222",
-          "valid_to": "20270330",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -3561,7 +3561,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270330",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -3570,7 +3570,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270330",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -3579,7 +3579,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270330",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -3597,7 +3597,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270330",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -3624,7 +3624,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270330",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -3651,7 +3651,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270330",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -4831,8 +4831,8 @@
           "name": "赤磐市広域路線バス・市民バス",
           "pole_count": 358,
           "rt": false,
-          "valid_from": "20261126",
-          "valid_to": "20271125",
+          "valid_from": "20261228",
+          "valid_to": "20271227",
           "area": "岡山県赤磐市",
           "license": "CC0 1.0",
           "attribution": "赤磐市（ODPT / CC0）",
@@ -4946,7 +4946,7 @@
     {
       "pref": 34,
       "name": "広島県",
-      "pole_count": 12700,
+      "pole_count": 12699,
       "index_url": "data/index/pref_34.json",
       "timetable_base": "data/timetables/pref_34",
       "bounds": {
@@ -4961,8 +4961,8 @@
           "name": "広島電鉄（広電バス）",
           "pole_count": 2387,
           "rt": true,
-          "valid_from": "20261224",
-          "valid_to": "20270624",
+          "valid_from": "20261229",
+          "valid_to": "20270629",
           "area": "広島市・周辺（広電バス）",
           "area_en": "Hiroshima (Hiroden Bus)",
           "license": "CC0 1.0",
@@ -4998,7 +4998,7 @@
           "name": "中国バス",
           "pole_count": 1318,
           "rt": true,
-          "valid_from": "20261102",
+          "valid_from": "20261229",
           "valid_to": "20270401",
           "area": "福山・尾道・府中",
           "license": "CC0 1.0",
@@ -5034,8 +5034,8 @@
           "name": "呉市生活バス",
           "pole_count": 705,
           "rt": true,
-          "valid_from": "20261224",
-          "valid_to": "20270624",
+          "valid_from": "20261229",
+          "valid_to": "20270629",
           "area": "広島県呉市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・呉市生活バス（CC0）",
@@ -5046,7 +5046,7 @@
           "name": "井笠バスカンパニー",
           "pole_count": 665,
           "rt": true,
-          "valid_from": "20261102",
+          "valid_from": "20261229",
           "valid_to": "20270401",
           "area": "福山・笠岡・井原",
           "license": "CC0 1.0",
@@ -5068,9 +5068,9 @@
         {
           "id": "ext_hiroshima_tomotetsu",
           "name": "鞆鉄道（トモテツバス）",
-          "pole_count": 544,
+          "pole_count": 543,
           "rt": true,
-          "valid_from": "20261102",
+          "valid_from": "20261229",
           "valid_to": "20270401",
           "area": "広島県福山市",
           "license": "CC0 1.0",
@@ -5094,8 +5094,8 @@
           "name": "廿日市市自主運行バス",
           "pole_count": 325,
           "rt": true,
-          "valid_from": "20261224",
-          "valid_to": "20270624",
+          "valid_from": "20261229",
+          "valid_to": "20270629",
           "area": "広島県廿日市市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・廿日市市（CC0）",
@@ -6411,7 +6411,7 @@
           "name": "熊本電鉄（熊本電鉄バス）",
           "pole_count": 561,
           "rt": true,
-          "valid_from": "20261202",
+          "valid_from": "20261229",
           "valid_to": "20270401",
           "license": "CC BY 4.0"
         },
@@ -6421,7 +6421,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270331",
+          "valid_to": "20270401",
           "license": "CC BY 4.0"
         },
         {
@@ -6718,7 +6718,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-28T08:45:48+09:00",
+  "generated_at": "2026-12-29T11:59:57+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
