@@ -120,7 +120,7 @@
     {
       "pref": 2,
       "name": "青森県",
-      "pole_count": 6129,
+      "pole_count": 6130,
       "index_url": "data/index/pref_02.json",
       "timetable_base": "data/timetables/pref_02",
       "bounds": {
@@ -163,10 +163,10 @@
         {
           "id": "八戸市交通部（八戸市営バス）",
           "name": "八戸市交通部（八戸市営バス）",
-          "pole_count": 679,
+          "pole_count": 680,
           "rt": false,
-          "valid_from": "20261212",
-          "valid_to": "20261230",
+          "valid_from": "20260612",
+          "valid_to": "20270331",
           "license": "CC BY 4.0"
         },
         {
@@ -456,7 +456,7 @@
     {
       "pref": 4,
       "name": "宮城県",
-      "pole_count": 2282,
+      "pole_count": 2284,
       "index_url": "data/index/pref_04.json",
       "timetable_base": "data/timetables/pref_04",
       "bounds": {
@@ -469,10 +469,10 @@
         {
           "id": "sendai",
           "name": "仙台市交通局（仙台市営バス）",
-          "pole_count": 2055,
+          "pole_count": 2057,
           "rt": true,
-          "valid_from": "20261201",
-          "valid_to": "20261230",
+          "valid_from": "20261231",
+          "valid_to": "20270719",
           "area": "仙台市",
           "license": "CC BY 4.0",
           "attribution": "仙台市交通局（ODPT / CC BY 4.0）",
@@ -1438,7 +1438,7 @@
     {
       "pref": 12,
       "name": "千葉県",
-      "pole_count": 1848,
+      "pole_count": 1849,
       "index_url": "data/index/pref_12.json",
       "timetable_base": "data/timetables/pref_12",
       "bounds": {
@@ -1451,10 +1451,10 @@
         {
           "id": "成田市（成田市コミュニティバス）",
           "name": "成田市（成田市コミュニティバス）",
-          "pole_count": 495,
+          "pole_count": 496,
           "rt": false,
-          "valid_from": "20260401",
-          "valid_to": "20261230",
+          "valid_from": "20261231",
+          "valid_to": "20271230",
           "license": "CC BY 4.0"
         },
         {
@@ -1558,8 +1558,8 @@
           "name": "東京都交通局（都営バス）",
           "pole_count": 3593,
           "rt": true,
-          "valid_from": "20261230",
-          "valid_to": "20291229",
+          "valid_from": "20261231",
+          "valid_to": "20291230",
           "license": "CC BY 4.0"
         },
         {
@@ -1956,7 +1956,7 @@
           "pole_count": 45,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270603",
+          "valid_to": "20270604",
           "area": "新潟県内高速バス・長岡線／上越線（市内一般路線は含まない）",
           "license": "CC BY 4.0",
           "attribution": "新潟交通・Bus-Vision配信のときライナーGTFSを時刻表・路線図用に加工（CC BY 4.0）",
@@ -3552,7 +3552,7 @@
           "pole_count": 920,
           "rt": false,
           "valid_from": "20261222",
-          "valid_to": "20270401",
+          "valid_to": "20270402",
           "license": "CC BY 4.0"
         },
         {
@@ -3561,7 +3561,7 @@
           "pole_count": 602,
           "rt": false,
           "valid_from": "20260908",
-          "valid_to": "20270401",
+          "valid_to": "20270402",
           "license": "CC BY 4.0"
         },
         {
@@ -3570,7 +3570,7 @@
           "pole_count": 577,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270401",
+          "valid_to": "20270402",
           "license": "CC BY 4.0"
         },
         {
@@ -3579,7 +3579,7 @@
           "pole_count": 444,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270401",
+          "valid_to": "20270402",
           "license": "CC BY 4.0"
         },
         {
@@ -3597,7 +3597,7 @@
           "pole_count": 432,
           "rt": false,
           "valid_from": "20261214",
-          "valid_to": "20270401",
+          "valid_to": "20270402",
           "license": "CC BY 4.0"
         },
         {
@@ -3624,7 +3624,7 @@
           "pole_count": 369,
           "rt": false,
           "valid_from": "20261001",
-          "valid_to": "20270401",
+          "valid_to": "20270402",
           "license": "CC BY 4.0"
         },
         {
@@ -3651,7 +3651,7 @@
           "pole_count": 252,
           "rt": false,
           "valid_from": "20260401",
-          "valid_to": "20270401",
+          "valid_to": "20270402",
           "license": "CC BY 4.0"
         },
         {
@@ -4946,7 +4946,7 @@
     {
       "pref": 34,
       "name": "広島県",
-      "pole_count": 12699,
+      "pole_count": 12676,
       "index_url": "data/index/pref_34.json",
       "timetable_base": "data/timetables/pref_34",
       "bounds": {
@@ -4974,8 +4974,8 @@
           "name": "芸陽バス",
           "pole_count": 1614,
           "rt": true,
-          "valid_from": "20261201",
-          "valid_to": "20270601",
+          "valid_from": "20261231",
+          "valid_to": "20270630",
           "area": "東広島・竹原・三原",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・芸陽バス（CC0）",
@@ -4984,10 +4984,10 @@
         {
           "id": "ext_hiroshima_hirokou",
           "name": "広島交通（広交観光・井原線含む）",
-          "pole_count": 1350,
+          "pole_count": 1327,
           "rt": true,
-          "valid_from": "20261201",
-          "valid_to": "20270601",
+          "valid_from": "20261231",
+          "valid_to": "20270630",
           "area": "広島市・安佐北区",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・広島交通（CC0）",
@@ -4999,7 +4999,7 @@
           "pole_count": 1318,
           "rt": true,
           "valid_from": "20261229",
-          "valid_to": "20270402",
+          "valid_to": "20270403",
           "area": "福山・尾道・府中",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・中国バス（CC0）",
@@ -5047,7 +5047,7 @@
           "pole_count": 665,
           "rt": true,
           "valid_from": "20261229",
-          "valid_to": "20270402",
+          "valid_to": "20270403",
           "area": "福山・笠岡・井原",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・井笠バスカンパニー（CC0）",
@@ -5058,8 +5058,8 @@
           "name": "広島バス",
           "pole_count": 613,
           "rt": true,
-          "valid_from": "20261228",
-          "valid_to": "20270628",
+          "valid_from": "20261231",
+          "valid_to": "20270630",
           "area": "広島市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・広島バス（CC0）",
@@ -5071,7 +5071,7 @@
           "pole_count": 543,
           "rt": true,
           "valid_from": "20261229",
-          "valid_to": "20270402",
+          "valid_to": "20270403",
           "area": "広島県福山市",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・鞆鉄道（CC0）",
@@ -5130,8 +5130,8 @@
           "name": "エイチ・ディー西広島（ボン・バス）",
           "pole_count": 130,
           "rt": true,
-          "valid_from": "20261013",
-          "valid_to": "20270413",
+          "valid_from": "20261231",
+          "valid_to": "20270630",
           "area": "広島市西区・佐伯区",
           "license": "CC0 1.0",
           "attribution": "広島県バス協会・エイチ・ディー西広島（CC0）",
@@ -6378,7 +6378,7 @@
     {
       "pref": 43,
       "name": "熊本県",
-      "pole_count": 6431,
+      "pole_count": 6430,
       "index_url": "data/index/pref_43.json",
       "timetable_base": "data/timetables/pref_43",
       "bounds": {
@@ -6391,9 +6391,9 @@
         {
           "id": "産交バス",
           "name": "産交バス",
-          "pole_count": 4621,
+          "pole_count": 4620,
           "rt": true,
-          "valid_from": "20261204",
+          "valid_from": "20261231",
           "valid_to": "20270403",
           "license": "CC BY 4.0"
         },
@@ -6402,7 +6402,7 @@
           "name": "熊本都市バス",
           "pole_count": 628,
           "rt": true,
-          "valid_from": "20261226",
+          "valid_from": "20261231",
           "valid_to": "20270407",
           "license": "CC BY 4.0"
         },
@@ -6412,7 +6412,7 @@
           "pole_count": 561,
           "rt": true,
           "valid_from": "20261229",
-          "valid_to": "20270402",
+          "valid_to": "20270403",
           "license": "CC BY 4.0"
         },
         {
@@ -6421,7 +6421,7 @@
           "pole_count": 533,
           "rt": true,
           "valid_from": "20261202",
-          "valid_to": "20270402",
+          "valid_to": "20270403",
           "license": "CC BY 4.0"
         },
         {
@@ -6718,7 +6718,7 @@
       ]
     }
   ],
-  "generated_at": "2026-12-30T10:24:41+09:00",
+  "generated_at": "2026-12-31T10:06:43+09:00",
   "gtfs_sync": true,
   "public_license_only": true
 }
