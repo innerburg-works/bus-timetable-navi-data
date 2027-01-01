@@ -4,7 +4,8 @@ import gzip
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
-from time import sleep
+from time import monotonic, sleep
+from urllib.error import HTTPError, URLError
 from urllib.request import urlopen
 from xml.etree import ElementTree
 
@@ -41,16 +42,27 @@ def verify_part(url, root, source):
 
 def verify(root, source):
     index = BASE + 'sitemap-route-maps.xml'
-    for attempt in range(60):
-        with urlopen(index, timeout=15) as response:
-            if response.headers.get('X-Bus-Route-Map-Revision') == source:
-                parts = [x.text for x in ElementTree.parse(response).getroot().iter(NS + 'loc')]
-                break
-        if attempt < 59:
-            sleep(10)
-    else:
-        raise RuntimeError(f'The production sitemap did not switch to {source}')
+    deadline = monotonic() + 900
+    observed = 'no response'
+    while True:
+        try:
+            with urlopen(index, timeout=15) as response:
+                observed = response.headers.get('X-Bus-Route-Map-Revision') or 'missing revision header'
+                if observed == source:
+                    parts = [x.text for x in ElementTree.parse(response).getroot().iter(NS + 'loc')]
+                    break
+        except HTTPError as error:
+            if error.code not in (408, 429) and not 500 <= error.code < 600:
+                raise
+            observed = f'HTTP {error.code}'
+        except (URLError, TimeoutError) as error:
+            observed = f'{type(error).__name__}: {error}'
+        remaining = deadline - monotonic()
+        if remaining <= 0:
+            raise RuntimeError(f'The production sitemap did not switch to {source}; last observed: {observed}')
+        sleep(min(10, remaining))
     expected = {p.name for p in (root / 'route-map-sitemaps').glob('*.xml.gz')}
+    assert expected, 'No expected sitemap files found'
     assert len(parts) == len(expected) and {url.rsplit('/', 1)[1] for url in parts} == expected
     assert all(url.startswith(BASE + 'route-map-sitemaps/') for url in parts)
     with ThreadPoolExecutor(max_workers=4) as executor:
