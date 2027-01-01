@@ -640,10 +640,74 @@ def write_pref_shards_z(pref_code: int, poles: List[Dict], out_dir: Path) -> Opt
 
 # Keep known public boarding points discoverable during a verified seasonal feed gap.
 CATALOG_OFFICIAL_NOTICE = {
+    # Official timetable pages verified on 2027-01-01. Do not invent new departures.
+    ("shingovillage", "shingo-mizubashogo"): (
+        2, "nat_p02_022_", "https://www.vill.shingo.aomori.jp/sight/sight_main/sight-map/",
+    ),
+    ("sotogahamatown", "sotogahama-townbus"): (
+        2, "nat_p02_023_", "https://www.town.sotogahama.lg.jp/kurashi/koutsuu/",
+    ),
+    ("wakocity", "Wako-City-junkanbus"): (
+        11, "nat_p11_111_", "https://www.city.wako.lg.jp/machizukuri/kotsu/1010340/1011000/1005973/index.html",
+    ),
+    ("samukawatown", "mokusei-go_eastroute"): (
+        14, "nat_p14_136_", "https://www.town.samukawa.kanagawa.jp/soshiki/toshikensetsu/toshikeikaku/tokei_kaihatsu/info/koukyoukoutsu/bus_mokusei/12400.html",
+    ),
+    ("hamabus", "iwata_seikatsubus"): (
+        22, "nat_p22_259_", "https://www.hamabus.co.jp/",
+    ),
+    ("tokubus-nanbu", "tokushimabusnanbu"): (
+        36, "nat_p36_418_", "https://nanbu.tokubus.co.jp/rosenbus/",
+    ),
+    ("yanbaru-expressbus", "yanbaru-express-bus"): (
+        47, "nat_p47_543_", "https://yanbaru-expressbus.com/timetable/",
+    ),
     ("nagadenbus", "nagadenbus-exp"): (
         20, "nat_p20_204_", "https://www.nagadenbus.co.jp/news/2026/10/2026-2027.php",
     ),
 }
+
+
+# Exact, officially confirmed suspension; never suppress disappearance of another feed.
+CONFIRMED_CATALOG_SUSPENSIONS = {
+    (40, "nat_p40_498_"): (
+        "20261201", "https://www.city.kitakyushu.lg.jp/contents/924_00467.html",
+    ),
+}
+
+
+def catalog_expiry(poles):
+    # Some boarding points have no service calendar. Require a known feed
+    # end date, reject malformed dates, and include calendar exceptions.
+    dates = []
+    for pole in poles:
+        for value in (pole.get("feed_valid_to"), poles_calendar_range([pole])[1]):
+            if not value:
+                continue
+            day = str(value)
+            if not re.fullmatch(r"\d{8}", day):
+                return ""
+            dates.append(day)
+    return max(dates, default="")
+
+
+def confirmed_catalog_suspension(pref, previous, staging, ref):
+    if not previous:
+        return False
+    for (code, prefix), (effective, url) in CONFIRMED_CATALOG_SUSPENSIONS.items():
+        if code != pref or ref < effective:
+            continue
+        if not all(pid.startswith(prefix) for pid in previous):
+            continue
+        if any(pid.startswith(prefix) for pid in staging):
+            continue
+        expiry = catalog_expiry(previous.values())
+        if expiry and expiry < effective and all(
+            pole.get("feed_license") == "CC BY 4.0" for pole in previous.values()
+        ):
+            print(f"[CONFIRMED-SUSPENSION] pref_{pref:02d} {prefix}: {len(previous)} poles; {url}")
+            return True
+    return False
 
 
 def expired_catalog_notice(published, staging, prefix, ref, official_url):
@@ -652,20 +716,18 @@ def expired_catalog_notice(published, staging, prefix, ref, official_url):
     previous = {pid: pole for pid, pole in published.items() if pid.startswith(prefix)}
     if not previous:
         return {}
-    expiry_dates = [
-        str(pole.get("feed_valid_to") or poles_calendar_range([pole])[1])
-        for pole in previous.values()
-    ]
-    if any(not re.fullmatch(r"\d{8}", day) or day >= ref for day in expiry_dates):
+    last_day = catalog_expiry(previous.values())
+    if not last_day or last_day >= ref:
         return {}
     if any(pole.get("feed_license") != "CC BY 4.0" for pole in previous.values()):
         return {}
-    last_day = max(expiry_dates)
     for pole in previous.values():
         pole.update(feed_expired=True, feed_valid_to=last_day, timetable_url=official_url)
         pole.pop("onward", None)
         pole.pop("onward_z", None)
         pole.pop("svc_cal", None)
+        pole.pop("rt_feed", None)
+        pole["supports_realtime"] = False
         # Preserve route identity for bookmarks and the official-information link only.
         for i, route in enumerate(pole.get("routes", [])):
             pole["routes"][i] = {
@@ -1216,6 +1278,10 @@ def verify_preservation(published_data_dir: Path, staging_data_dir: Path) -> Tup
                 if len(replacement_names) == 1 and all(replacement_names):
                     print(f"[RENAME] pref_{pcode:02d} {op_name} -> {next(iter(replacement_names))} ({prev_cnt} poles)")
                     continue
+            if len(previous_ids) == prev_cnt and confirmed_catalog_suspension(
+                pcode, {pid: pub_poles[pid] for pid in previous_ids}, stg_poles, today_jst_ymd()
+            ):
+                continue
             issues.append(f"pref_{pcode:02d} operator vanished: {op_name} ({prev_cnt} -> 0)")
 
     return len(issues) == 0, issues
